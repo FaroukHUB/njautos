@@ -1,0 +1,432 @@
+import type { Sector } from "./types";
+import { city } from "./shared";
+
+/**
+ * Normandie : Eure (27), Seine-Maritime (76), Calvados (14), Orne (61), Manche (50).
+ * Plus on s'éloigne des Mureaux, plus les interventions sont planifiées :
+ * les textes le disent honnêtement, sans promettre de délai.
+ */
+export const citiesNormandie: Sector[] = [
+  city({
+    slug: "vernon",
+    featured: true,
+    description:
+      "Épaviste à Vernon (27200) : enlèvement d'épave gratuit, dépannage et remorquage par NJ Autos, à une trentaine de kilomètres des Mureaux par l'A13.",
+    keywords: ["épaviste Vernon", "dépannage Vernon", "enlèvement voiture Vernon", "remorquage Vernon 27", "casse auto Vernon"],
+    lead:
+      "Vernon est la première grande ville normande en descendant la Seine depuis les Yvelines, à une trentaine de kilomètres des Mureaux. NJ Autos y intervient régulièrement pour l'enlèvement d'épave, le dépannage et le remorquage.",
+    access: [
+      "Indiquez le quartier (centre, Vernonnet, Les Valmeux, Boutardes…) ou la commune voisine.",
+      "Rue en pente vers la Seine : signalez-le.",
+      "Panne sur l'A13 : utilisez les bornes d'appel ; nous reprenons le véhicule une fois sorti de l'autoroute.",
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous souvent à Vernon ?",
+        a: "Oui. C'est l'une des villes hors Île-de-France les plus proches de notre base des Mureaux, à une trentaine de kilomètres.",
+      },
+      {
+        q: "Et à Saint-Marcel ou Gaillon ?",
+        a: "Oui, comme dans toutes les communes autour de Vernon.",
+      },
+    ],
+    related: ["evreux", "mantes-la-jolie", "louviers", "les-mureaux"],
+    local: {
+      variant: 2,
+      guide: {
+        title: "La porte de la Normandie",
+        paragraphs: [
+          "Vernon est séparée de Vernonnet par la Seine. La ville mêle centre ancien, quartiers d'immeubles et zones pavillonnaires sur les hauteurs. L'A13 passe tout près, ce qui en fait un point d'accès facile depuis Les Mureaux.",
+          "Pour une épave, l'enlèvement est gratuit si le véhicule est complet. Pour une panne, nous pouvons souvent intervenir dans la journée, voire plus vite selon le planning.",
+        ],
+      },
+      situations: {
+        title: "Ce qu'on rencontre à Vernon",
+        items: [
+          {
+            title: "Voiture garée en pente",
+            text: "Précisez si le frein tient et si les roues tournent.",
+          },
+          {
+            title: "Panne en sortie d'A13",
+            text: "Une fois sorti de l'autoroute, le véhicule est remorqué où vous voulez.",
+          },
+          {
+            title: "Épave dans un jardin",
+            text: "Décrivez l'accès : largeur du portail, état du sol.",
+          },
+        ],
+      },
+      nearby: ["Saint-Marcel", "Saint-Just", "Gaillon", "Pacy-sur-Eure", "Giverny"],
+    },
+  }),
+  city({
+    slug: "evreux",
+    description:
+      "Enlèvement d'épave gratuit à Évreux (27000), préfecture de l'Eure. Dépannage, remorquage et rachat de véhicules par NJ Autos.",
+    keywords: ["épaviste Évreux", "dépannage Évreux", "enlèvement voiture Évreux", "remorquage Évreux", "casse auto Évreux"],
+    lead:
+      "Évreux, préfecture de l'Eure, est à moins de 60 km des Mureaux. NJ Autos y intervient pour l'enlèvement d'épave, le dépannage, le remorquage et le rachat de véhicules, en ville comme dans les communes alentour.",
+    access: [
+      "Indiquez le quartier (centre, Madeleine, Nétreville, La Forêt…).",
+      "Commune rurale proche : donnez le lieu-dit et l'accès au véhicule.",
+      "Panne sur la N13 ou la N154 : mettez-vous en sécurité avant d'appeler.",
+    ],
+    faq: [
+      {
+        q: "Combien de temps pour venir à Évreux ?",
+        a: "Évreux est à environ 56 km des Mureaux à vol d'oiseau. Le délai dépend du planning et de l'heure ; il vous est annoncé au téléphone.",
+      },
+      {
+        q: "Rachetez-vous les voitures en panne à Évreux ?",
+        a: "Oui, après étude. Décrivez le véhicule et joignez des photos.",
+        link: { href: "/rachat-vehicule", label: "Rachat de véhicule" },
+      },
+    ],
+    related: ["vernon", "louviers", "dreux", "rouen"],
+    local: {
+      variant: 1,
+      guide: {
+        title: "Préfecture de l'Eure, à moins d'une heure des Mureaux",
+        paragraphs: [
+          "Évreux est la plus grande ville de l'Eure. Le quartier de la Madeleine et celui de Nétreville comptent beaucoup d'immeubles avec parkings, le centre a des rues plus anciennes, et la périphérie est pavillonnaire.",
+          "Autour de la ville, les communes rurales du plateau de Saint-André et de la vallée de l'Iton ont souvent des véhicules hors d'usage stockés dans des cours ou des hangars.",
+          "Comme Évreux est reliée aux Yvelines par la N13, nous y intervenons régulièrement, pour une épave comme pour une panne.",
+        ],
+      },
+      situations: {
+        title: "Trois cas fréquents à Évreux",
+        items: [
+          {
+            title: "Épave en parking de résidence",
+            text: "Carte grise et pièce d'identité : l'enlèvement est gratuit si elle est complète.",
+          },
+          {
+            title: "Voiture dans une cour de village",
+            text: "Décrivez le chemin et la place pour manœuvrer.",
+          },
+          {
+            title: "Panne sur la N13",
+            text: "Mettez-vous en sécurité et appelez.",
+          },
+        ],
+      },
+      nearby: ["Gravigny", "Guichainville", "Saint-Sébastien-de-Morsent", "Arnières-sur-Iton", "Le Vieil-Évreux"],
+    },
+  }),
+  city({
+    slug: "louviers",
+    description:
+      "Épave à Louviers (27400) ? Enlèvement gratuit, dépannage et remorquage par NJ Autos, entre Évreux et Rouen, à environ 60 km des Mureaux.",
+    keywords: ["épaviste Louviers", "dépannage Louviers", "enlèvement voiture Louviers", "remorquage Louviers", "épaviste Val-de-Reuil"],
+    lead:
+      "Louviers, dans la vallée de l'Eure, est voisine de Val-de-Reuil et de l'A13. NJ Autos y intervient pour l'enlèvement d'épave, le dépannage et le remorquage, à environ 60 km des Mureaux.",
+    access: [
+      "Indiquez le quartier ou la commune voisine (Val-de-Reuil, Incarville, Pinterville…).",
+      "Zone d'activité : donnez le nom de l'entreprise et l'entrée.",
+      "Centre ancien : signalez les rues étroites.",
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous à Val-de-Reuil ?",
+        a: "Oui, Val-de-Reuil et toutes les communes de l'agglomération sont couvertes.",
+      },
+      {
+        q: "L'enlèvement est-il gratuit à Louviers ?",
+        a: "Oui, pour un véhicule complet et accessible.",
+      },
+    ],
+    related: ["evreux", "rouen", "vernon"],
+    local: {
+      variant: 3,
+      guide: {
+        title: "Entre l'Eure et l'A13",
+        paragraphs: [
+          "Louviers est une ville ancienne, avec un centre aux rues étroites, voisine de Val-de-Reuil, ville nouvelle aux zones d'activité importantes. L'A13 passe à proximité.",
+          "Pour les particuliers, l'enlèvement d'une épave est simple et gratuit si le véhicule est complet. Pour les entreprises de Val-de-Reuil, des enlèvements groupés sont possibles.",
+        ],
+      },
+      situations: {
+        title: "Ce qu'on rencontre autour de Louviers",
+        items: [
+          {
+            title: "Véhicule d'entreprise hors d'usage",
+            text: "Enlèvement groupé ou rachat selon l'état.",
+          },
+          {
+            title: "Voiture dans une rue étroite",
+            text: "On choisit un horaire calme pour charger.",
+          },
+          {
+            title: "Panne près de l'A13",
+            text: "Une fois sorti de l'autoroute, le véhicule est remorqué.",
+          },
+        ],
+      },
+      nearby: ["Val-de-Reuil", "Incarville", "Pinterville", "Le Vaudreuil", "Acquigny"],
+    },
+  }),
+  city({
+    slug: "rouen",
+    featured: true,
+    description:
+      "Épaviste à Rouen (76000, 76100) : enlèvement d'épave gratuit, remorquage et rachat de véhicules par NJ Autos, à moins de 80 km des Mureaux.",
+    keywords: ["épaviste Rouen", "enlèvement épave Rouen", "remorquage Rouen", "rachat voiture Rouen", "casse auto Rouen"],
+    lead:
+      "Rouen, préfecture de la Normandie et de la Seine-Maritime, est à moins de 80 km des Mureaux par l'A13. NJ Autos y intervient pour l'enlèvement d'épave gratuit, le remorquage et le rachat de véhicules, rive droite comme rive gauche.",
+    access: [
+      "Précisez la rive (droite ou gauche) et le quartier.",
+      "Centre historique : signalez les rues pavées, étroites ou piétonnes.",
+      "Parking souterrain : indiquez la hauteur et le niveau.",
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous dans toute la métropole de Rouen ?",
+        a: "Oui : Sotteville-lès-Rouen, Le Grand-Quevilly, Saint-Étienne-du-Rouvray, Mont-Saint-Aignan… Les interventions sont planifiées selon le secteur.",
+      },
+      {
+        q: "Faites-vous du dépannage d'urgence à Rouen ?",
+        a: "Selon le planning, c'est parfois possible dans la journée. Pour une urgence immédiate, on vous dit franchement si un dépanneur local sera plus rapide.",
+      },
+    ],
+    related: ["louviers", "evreux", "le-havre", "vernon"],
+    local: {
+      variant: 2,
+      guide: {
+        title: "Une grande métropole sur la Seine",
+        paragraphs: [
+          "Rouen est coupée en deux par la Seine. La rive droite concentre le centre historique, aux rues étroites et souvent piétonnes ; la rive gauche est plus récente, avec des quartiers d'immeubles et de grandes zones d'activité.",
+          "Pour un enlèvement dans le centre ancien, il faut trouver un point d'accès pour le camion. En périphérie, les parkings de résidence et les zones d'activité sont plus simples.",
+          "Rouen étant à environ 80 km de notre base, les interventions sont organisées à l'avance, souvent en regroupant plusieurs demandes de la métropole.",
+        ],
+      },
+      situations: {
+        title: "Trois cas fréquents à Rouen",
+        items: [
+          {
+            title: "Voiture dans le centre ancien",
+            text: "Indiquez la rue et le point d'accès le plus proche pour un camion.",
+          },
+          {
+            title: "Véhicule accidenté à racheter",
+            text: "Décrivez les dégâts, joignez des photos : offre après étude.",
+          },
+          {
+            title: "Rapatriement vers l'Île-de-France",
+            text: "Remorquage longue distance sur rendez-vous.",
+          },
+        ],
+      },
+      nearby: ["Sotteville-lès-Rouen", "Le Petit-Quevilly", "Mont-Saint-Aignan", "Bihorel", "Saint-Étienne-du-Rouvray"],
+    },
+  }),
+  city({
+    slug: "le-havre",
+    locative: "au Havre",
+    description:
+      "Enlèvement d'épave gratuit au Havre (76600) : remorquage et rachat de véhicules par NJ Autos, sur rendez-vous depuis Les Mureaux.",
+    keywords: ["épaviste Le Havre", "enlèvement épave Le Havre", "remorquage Le Havre", "rachat voiture Le Havre"],
+    lead:
+      "Le Havre est à environ 140 km des Mureaux, à l'embouchure de la Seine. NJ Autos y intervient sur rendez-vous pour l'enlèvement gratuit des épaves, le remorquage longue distance et le rachat de véhicules.",
+    access: [
+      "Indiquez le quartier (centre reconstruit, Sanvic, Mont-Gaillard, Caucriauville…) : ville basse ou ville haute.",
+      "Zone portuaire : donnez le nom de l'entreprise et l'entrée camion.",
+      "Proposez plusieurs dates : les déplacements sont regroupés.",
+    ],
+    faq: [
+      {
+        q: "Combien de temps faut-il pour une intervention au Havre ?",
+        a: "Les déplacements au Havre sont planifiés et regroupés. Le délai dépend des autres demandes du secteur ; il vous est annoncé lors de l'étude.",
+      },
+      {
+        q: "L'enlèvement est-il gratuit malgré la distance ?",
+        a: "Oui, pour un véhicule complet et accessible.",
+      },
+    ],
+    related: ["rouen", "caen"],
+    local: {
+      variant: 1,
+      guide: {
+        title: "Ville basse, ville haute et port",
+        paragraphs: [
+          "Le Havre est divisée entre la ville basse, reconstruite après la guerre avec de larges avenues, et la ville haute, sur le plateau, plus pavillonnaire. Le port et ses zones industrielles occupent une grande partie de l'estuaire.",
+          "Les larges avenues de la ville basse facilitent le chargement. Sur le plateau, il faut parfois préciser la rue et l'accès. Pour les entreprises du port, des enlèvements groupés sont possibles.",
+        ],
+      },
+      situations: {
+        title: "Ce qu'on rencontre au Havre",
+        items: [
+          {
+            title: "Épave en parking de résidence",
+            text: "Enlèvement gratuit si elle est complète, sur rendez-vous.",
+          },
+          {
+            title: "Véhicules d'entreprise portuaire",
+            text: "Enlèvement groupé ou rachat.",
+          },
+          {
+            title: "Voiture à rapatrier en région parisienne",
+            text: "Remorquage longue distance.",
+          },
+        ],
+      },
+      nearby: ["Montivilliers", "Harfleur", "Sainte-Adresse", "Gonfreville-l'Orcher", "Octeville-sur-Mer"],
+    },
+  }),
+  city({
+    slug: "caen",
+    description:
+      "Épaviste à Caen (14000), préfecture du Calvados : enlèvement d'épave gratuit, remorquage et rachat de véhicules sur rendez-vous par NJ Autos.",
+    keywords: ["épaviste Caen", "enlèvement épave Caen", "remorquage Caen", "rachat voiture Caen"],
+    lead:
+      "Caen, préfecture du Calvados, est à environ 170 km des Mureaux par l'A13. NJ Autos y intervient sur rendez-vous pour l'enlèvement gratuit des épaves, le remorquage longue distance et le rachat de véhicules.",
+    access: [
+      "Indiquez le quartier (centre, Grâce-de-Dieu, Chemin Vert, Folie-Couvrechef…) ou la commune de l'agglomération.",
+      "Parking de résidence : précisez qui peut ouvrir.",
+      "Proposez plusieurs créneaux : les déplacements sont regroupés.",
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous dans l'agglomération caennaise ?",
+        a: "Oui : Hérouville-Saint-Clair, Mondeville, Ifs, Bretteville-sur-Odon… sur rendez-vous.",
+      },
+      {
+        q: "Faites-vous du dépannage d'urgence à Caen ?",
+        a: "Non, la distance est trop grande. Nous intervenons pour les épaves, le remorquage planifié et le rachat.",
+      },
+    ],
+    related: ["le-havre", "alencon", "saint-lo"],
+    local: {
+      variant: 3,
+      guide: {
+        title: "Des interventions planifiées dans le Calvados",
+        paragraphs: [
+          "Caen est une grande ville universitaire, avec des quartiers d'immeubles, un centre reconstruit après la guerre et une périphérie pavillonnaire. Beaucoup d'étudiants y laissent une voiture en fin d'études.",
+          "Comme la ville est loin de notre base, nous organisons les interventions par tournée. Un créneau souple permet de vous proposer une date plus rapidement.",
+        ],
+      },
+      situations: {
+        title: "Trois cas fréquents à Caen",
+        items: [
+          {
+            title: "Voiture d'étudiant abandonnée",
+            text: "Carte grise et pièce d'identité du propriétaire sont nécessaires.",
+          },
+          {
+            title: "Épave en résidence",
+            text: "Enlèvement gratuit si elle est complète.",
+          },
+          {
+            title: "Véhicule à rapatrier",
+            text: "Remorquage longue distance sur rendez-vous.",
+          },
+        ],
+      },
+      nearby: ["Hérouville-Saint-Clair", "Mondeville", "Ifs", "Bretteville-sur-Odon", "Colombelles"],
+    },
+  }),
+  city({
+    slug: "alencon",
+    description:
+      "Enlèvement d'épave gratuit à Alençon (61000), préfecture de l'Orne. Remorquage et rachat de véhicules sur rendez-vous par NJ Autos.",
+    keywords: ["épaviste Alençon", "enlèvement épave Alençon", "remorquage Alençon", "enlèvement voiture Orne"],
+    lead:
+      "Alençon, préfecture de l'Orne, est à environ 150 km des Mureaux. NJ Autos y intervient sur rendez-vous pour l'enlèvement gratuit des épaves, le remorquage et le rachat de véhicules, en ville et dans les communes rurales alentour.",
+    access: [
+      "Indiquez le quartier ou la commune (Damigny, Saint-Germain-du-Corbéis, Condé-sur-Sarthe…).",
+      "Propriété rurale : décrivez le chemin et l'emplacement du véhicule.",
+      "Proposez plusieurs dates.",
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous dans les villages autour d'Alençon ?",
+        a: "Oui, sur rendez-vous. Décrivez bien l'accès au véhicule.",
+      },
+      {
+        q: "Une vieille voiture est dans ma grange depuis des années : la reprenez-vous ?",
+        a: "Oui. Si elle est complète, l'enlèvement est gratuit. Sinon, les conditions vous sont annoncées avant le déplacement.",
+      },
+    ],
+    related: ["caen", "le-mans", "chartres"],
+    local: {
+      variant: 2,
+      guide: {
+        title: "Une préfecture au cœur d'un territoire rural",
+        paragraphs: [
+          "Alençon est une ville moyenne, entourée de campagnes et de forêts. Les véhicules hors d'usage s'y trouvent souvent sur des propriétés privées, dans des cours ou des granges.",
+          "Les interventions sont planifiées, parfois en tournée avec la Sarthe voisine. Une bonne description de l'accès permet d'enlever le véhicule du premier coup.",
+        ],
+      },
+      situations: {
+        title: "Ce qu'on rencontre autour d'Alençon",
+        items: [
+          {
+            title: "Voiture dans une grange",
+            text: "Précisez si elle est sur ses roues et si on peut la tirer dehors.",
+          },
+          {
+            title: "Épave en ville",
+            text: "Enlèvement gratuit pour un véhicule complet.",
+          },
+          {
+            title: "Remorquage vers un garage",
+            text: "Sur rendez-vous, vers la destination de votre choix.",
+          },
+        ],
+      },
+      nearby: ["Damigny", "Saint-Germain-du-Corbéis", "Condé-sur-Sarthe", "Valframbert", "Cerisé"],
+    },
+  }),
+  city({
+    slug: "saint-lo",
+    description:
+      "Épaviste à Saint-Lô (50000), préfecture de la Manche : enlèvement d'épave gratuit, remorquage et rachat de véhicules sur rendez-vous.",
+    keywords: ["épaviste Saint-Lô", "enlèvement épave Saint-Lô", "enlèvement voiture Manche", "remorquage Saint-Lô"],
+    lead:
+      "Saint-Lô, préfecture de la Manche, est à un peu plus de 200 km des Mureaux. NJ Autos y intervient sur rendez-vous pour l'enlèvement gratuit des épaves, le remorquage longue distance et le rachat de véhicules.",
+    access: [
+      "Indiquez la commune ou le lieu-dit, avec un repère visible.",
+      "Décrivez le chemin et l'endroit où le camion peut se garer.",
+      "Proposez plusieurs dates : les interventions sont regroupées.",
+    ],
+    faq: [
+      {
+        q: "Faites-vous du dépannage d'urgence à Saint-Lô ?",
+        a: "Non, la distance est trop grande. Nous intervenons sur rendez-vous pour les épaves, le remorquage et le rachat.",
+      },
+      {
+        q: "L'enlèvement est-il gratuit dans la Manche ?",
+        a: "Oui, pour un véhicule complet et accessible.",
+      },
+    ],
+    related: ["caen", "laval"],
+    local: {
+      variant: 1,
+      guide: {
+        title: "Au cœur du bocage",
+        paragraphs: [
+          "Saint-Lô est une ville moyenne, entourée par le bocage normand. Les véhicules à enlever sont souvent dans des fermes ou des propriétés rurales, au bout de chemins bordés de haies.",
+          "Nous ne promettons pas d'intervention rapide à Saint-Lô : la distance ne le permet pas. En revanche, pour une épave, un rachat ou un remorquage planifié, nous organisons le déplacement avec vous.",
+        ],
+      },
+      situations: {
+        title: "Trois cas fréquents autour de Saint-Lô",
+        items: [
+          {
+            title: "Voiture dans une ferme",
+            text: "Décrivez le chemin et la place pour manœuvrer.",
+          },
+          {
+            title: "Véhicule à rapatrier",
+            text: "Remorquage longue distance vers l'Île-de-France ou ailleurs.",
+          },
+          {
+            title: "Voiture accidentée à vendre",
+            text: "Étude de rachat sur photos.",
+          },
+        ],
+      },
+      nearby: ["Agneaux", "Saint-Georges-Montcocq", "Baudre", "Le Mesnil-Rouxelin", "La Barre-de-Semilly"],
+    },
+  }),
+];

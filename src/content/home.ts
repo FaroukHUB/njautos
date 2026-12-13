@@ -1,0 +1,193 @@
+import type { FaqItem } from "./sectors/types";
+
+/**
+ * Contenus de l'accueil. Règle : aucune preuve, implantation, disponibilité,
+ * délai ou tarif inventé. Ce qui dépend d'une confirmation de l'entreprise est
+ * formulé comme vérifié au cas par cas.
+ */
+
+/* B + E — Rôles et déroulement ------------------------------------------- */
+
+export const roles = [
+  {
+    who: "NJ Autos",
+    title: "Répond, se déplace et enlève le véhicule",
+    points: [
+      "Répond à votre appel 24h/24, ou vous rappelle après votre demande en ligne.",
+      "Vérifie la faisabilité : commune, accès, état du véhicule, matériel à prévoir.",
+      "Vous indique les documents à préparer selon votre situation.",
+      "Charge le véhicule sur sa dépanneuse et le conduit vers un centre VHU agréé."
+    ],
+  },
+  {
+    who: "Le centre VHU agréé",
+    title: "Assure la prise en charge réglementaire",
+    points: [
+      "Prend en charge le véhicule hors d'usage.",
+      "Le dépollue, récupère les pièces réutilisables et oriente le reste vers le recyclage.",
+      "Délivre le certificat de destruction.",
+    ],
+  },
+];
+
+export const steps = [
+  {
+    title: "Vous préparez la demande",
+    text: "Appelez 24h/24 ou remplissez le formulaire : commune, véhicule, état et accès. Une photo du véhicule et de l'accès aide beaucoup.",
+  },
+  {
+    title: "On vérifie avec vous",
+    text: "Faisabilité selon l'accès et l'état, matériel nécessaire, points administratifs (titulaire, gage, carte grise perdue). Elle vous rappelle si une précision manque.",
+  },
+  {
+    title: "Conditions et rendez-vous confirmés",
+    text: "Vous savez avant le déplacement si l'enlèvement est gratuit ou non, quels documents remettre, et quand. Le créneau que vous avez proposé n'est retenu qu'après cette confirmation.",
+  },
+  {
+    title: "Enlèvement et certificat",
+    text: "Les documents sont vérifiés, le véhicule est chargé et conduit dans un centre VHU agréé, qui délivre le certificat de destruction selon la procédure applicable.",
+  },
+];
+
+/* C — Situations de véhicules -------------------------------------------- */
+
+export const situations = [
+  {
+    title: "Voiture en panne ou immobilisée depuis longtemps",
+    text: "Moteur cassé, boîte hors service, réparation trop chère, véhicule qui n'a pas roulé depuis des mois.",
+    provide: "Depuis quand il est immobilisé, si les pneus sont à plat, si les roues tournent encore.",
+    check: "Le chargement possible et le matériel à prévoir.",
+  },
+  {
+    title: "Véhicule accidenté",
+    text: "Après un choc, lorsque le véhicule n'est pas cédé à l'assureur.",
+    provide: "La nature des dégâts, si les roues avant sont faussées, et toute opposition signalée par l'expert ou l'assureur.",
+    check: "La situation administrative : une opposition peut bloquer la cession.",
+  },
+  {
+    title: "Véhicule non roulant",
+    text: "Batterie morte, freins grippés, direction bloquée, véhicule qui ne peut pas être poussé.",
+    provide: "S'il peut être déplacé, la distance jusqu'à la rue et la présence des clés.",
+    check: "Le matériel nécessaire (treuil, plateau) et la faisabilité sur place.",
+  },
+  {
+    title: "Véhicule difficile d'accès",
+    text: "Sous-sol, box, cour étroite, voie en pente, résidence fermée par badge.",
+    provide: "Le niveau et la hauteur maximale d'un parking, la largeur d'un portail, qui peut ouvrir.",
+    check: "Si un camion plateau peut accéder et charger le véhicule en sécurité.",
+  },
+];
+
+export const toVerify = [
+  {
+    title: "Sans clés",
+    text: "La direction ou la boîte peuvent rester bloquées. L'enlèvement reste souvent envisageable, mais il faut le signaler pour prévoir le bon matériel.",
+  },
+  {
+    title: "Sans roues ou incomplet",
+    text: "Le chargement est plus complexe et un véhicule incomplet ne relève pas forcément de la gratuité. Les conditions sont étudiées avant tout rendez-vous.",
+  },
+  {
+    title: "Sans carte grise",
+    text: "Une déclaration de perte ou de vol peut la remplacer. Chaque situation (perte, vol, héritage, véhicule étranger) est examinée avant de fixer un rendez-vous.",
+  },
+];
+
+/* D — Gratuité ----------------------------------------------------------- */
+
+export const freeConditions = [
+  {
+    title: "Un véhicule complet",
+    text: "Le moteur, le pot catalytique et la batterie sont présents. Un véhicule désossé ou incomplet fait l'objet d'une étude particulière.",
+  },
+  {
+    title: "Un accès normal",
+    text: "Le véhicule peut être approché et chargé sans manœuvre exceptionnelle. Sous-sol, absence de roues ou passage étroit : à signaler dans la demande.",
+  },
+  {
+    title: "Une commune desservie",
+    text: "Toute l'Île-de-France, la Normandie et les départements à environ 200 km des Mureaux. Au-delà, appelez pour en parler.",
+  },
+  {
+    title: "Une confirmation avant le rendez-vous",
+    text: "Gratuité ou conditions particulières : tout vous est annoncé avant le déplacement. Rien ne vous est demandé après coup.",
+  },
+];
+
+/* F — Rachat de taxis ---------------------------------------------------- */
+
+export const taxiCases = [
+  { title: "Fort kilométrage", text: "Un taxi qui a beaucoup roulé garde souvent de la valeur : faites-le étudier." },
+  { title: "Accidenté", text: "Choc avant, arrière ou latéral, avec ou sans rapport d'expertise." },
+  { title: "En panne", text: "Moteur, boîte, hybride ou électronique : décrivez la panne simplement." },
+  { title: "Fin d'activité ou changement", text: "Vous arrêtez ou vous renouvelez votre véhicule : vendez l'ancien sans annonce." },
+];
+
+/* G — Rachat ------------------------------------------------------------- */
+
+export const buybackInfo = [
+  "Le modèle, l'année et le kilométrage.",
+  "L'état mécanique et les dommages connus.",
+  "La présence des clés et de la carte grise à votre nom.",
+  "Plusieurs photos : avant, arrière, côtés, intérieur, compteur.",
+];
+
+/* H — Professionnels ----------------------------------------------------- */
+
+export const proUses = [
+  { title: "Une étude de rachat", text: "Un véhicule qui garde de la valeur : demandez une étude, sans estimation automatique." },
+  { title: "Les informations des véhicules", text: "État, clés, carte grise et accès au site : de quoi confirmer les conditions avant le passage." },
+  { title: "Des véhicules à faire enlever", text: "Épaves de clients ou véhicules abandonnés à l'atelier : décrivez le lot, les conditions sont étudiées." },
+  { title: "Une relation régulière", text: "Garages, carrossiers, dépanneurs : proposez une collaboration, ses modalités sont discutées au cas par cas." },
+];
+
+/* K — FAQ ---------------------------------------------------------------- */
+
+export const homeFaq: FaqItem[] = [
+  {
+    q: "Êtes-vous vraiment joignables 24h/24 ?",
+    a: "Oui, 24h/24 et 7j/7, jours fériés compris, au 07 65 87 87 63. Pour une panne ou un accident, appelez directement ; pour une épave, vous pouvez aussi faire la demande en ligne.",
+  },
+  {
+    q: "Faites-vous aussi le dépannage et le remorquage ?",
+    a: "Oui. En plus de l'enlèvement d'épave, NJ Autos dépanne les voitures et utilitaires (batterie, démarrage, crevaison) et les remorque sur camion plateau vers le garage de votre choix, toutes distances.",
+    link: { href: "/depannage", label: "Dépannage 24h/24" },
+  },
+  {
+    q: "L'enlèvement de mon épave est-il vraiment gratuit ?",
+    a: "Oui, pour un véhicule complet (moteur, pot catalytique, batterie) et accessible dans des conditions normales, dans une commune desservie. Pour un véhicule incomplet ou un accès particulier, les conditions vous sont annoncées avant le rendez-vous, jamais après.",
+    link: { href: "/enlevement-epave", label: "Voir les conditions de l'enlèvement" },
+  },
+  {
+    q: "Quels documents préparer pour faire enlever une épave ?",
+    a: "La carte grise barrée avec la mention « vendu pour destruction », datée et signée, la déclaration de cession et un certificat de situation administrative de moins de 15 jours. Des solutions existent si la carte grise est perdue ou volée.",
+    link: { href: "/centre-vhu", label: "Le détail des documents et des cas particuliers" },
+  },
+  {
+    q: "Mon véhicule ne roule plus et je n'ai plus les clés : est-ce possible ?",
+    a: "Souvent, mais cela se vérifie. Indiquez-le dans la demande : sans clés, la direction ou la boîte peuvent rester bloquées et l'équipe doit prévoir le bon matériel.",
+  },
+  {
+    q: "Le véhicule est dans un sous-sol ou un passage étroit : que faire ?",
+    a: "Décrivez l'accès (niveau, hauteur maximale, largeur du portail) et ajoutez une photo de l'entrée. La faisabilité est confirmée avant tout déplacement.",
+  },
+  {
+    q: "Est-ce que ma demande en ligne vaut rendez-vous ?",
+    a: "Non. Elle permet de vérifier la faisabilité et la situation administrative. Le rendez-vous est fixé ensuite, avec votre accord. Elle ne vaut pas non plus autorisation de destruction.",
+  },
+  {
+    q: "Rachetez-vous les taxis à fort kilométrage ou accidentés ?",
+    a: "Oui. Taxi très kilométré, accidenté ou en panne : décrivez-le et joignez des photos. L'équipe étudie le rachat et vous répond ; une offre définitive suppose de vérifier le véhicule.",
+    link: { href: "/rachat-taxi", label: "Faire racheter un taxi" },
+  },
+  {
+    q: "Comment se passe une étude de rachat ?",
+    a: "Vous envoyez les caractéristiques, l'état et des photos. L'équipe étudie la demande et vous indique si une offre est possible. Une première réponse reste indicative : l'offre définitive suppose de vérifier le véhicule.",
+    link: { href: "/rachat-vehicule", label: "Demander une étude de rachat" },
+  },
+  {
+    q: "Intervenez-vous dans ma commune ?",
+    a: "NJ Autos est basé aux Mureaux (78) et intervient dans toute l'Île-de-France, en Normandie et jusqu'à environ 200 km. En Île-de-France, nous intervenons 24h/24 ; plus loin, sur rendez-vous.",
+    link: { href: "/zones-intervention", label: "Les zones d'intervention" },
+  },
+];

@@ -1,0 +1,907 @@
+@import "tailwindcss";
+
+/*
+ * Identité visuelle NJ Autos : fond blanc, noir, rouge du logo et touches de
+ * jaune. Contrastes AA : rouge #c8102e sur blanc, texte blanc sur rouge,
+ * texte noir sur jaune #ffcf1a.
+ */
+@theme {
+  --font-sans: var(--font-barlow), ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+
+  --color-ink: #0c0c0d;
+  --color-ink-2: #1b1b1e;
+  --color-ink-3: #3e3e44;
+  --color-muted: #606068;
+  --color-line: #e6e6e9;
+  --color-surface: #f6f6f7;
+  --color-paper: #ffffff;
+
+  --color-brand: #d10f12;
+  --color-brand-dark: #a60b0e;
+  --color-brand-deep: #7a080a;
+  --color-forest: #121214;
+  --color-brand-bright: #ffcf1a;
+  --color-lime: #ffcf1a;
+  --color-lime-2: #ffdb4d;
+  --color-brand-soft: #fdeeee;
+
+  /* Anciens noms conservés, ramenés au jaune / neutre. */
+  --color-signal: #ffcf1a;
+  --color-mint: #f6f6f7;
+  --color-mint-2: #ececee;
+  --color-sun: #fff8db;
+  --color-sun-2: #fff1b8;
+  --color-warn-soft: #fff8db;
+
+  --color-danger: #b42318;
+  --color-danger-soft: #fdecea;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-feature-settings: "ss01";
+}
+
+::selection {
+  background: var(--color-lime);
+  color: var(--color-ink);
+}
+
+/* Focus visible, net et cohérent sur tous les éléments interactifs. */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid #d10f12;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@layer components {
+  /* Bouton d'appel : pilule vert WhatsApp, pastille noire, halo doux. */
+  .phone-key {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 999px;
+    background: var(--color-brand);
+    color: #fff;
+    text-decoration: none;
+    box-shadow: 0 10px 30px -10px rgb(209 15 18 / 0.6);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  }
+  .phone-key:hover {
+    background: var(--color-brand-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 16px 36px -12px rgb(209 15 18 / 0.75);
+  }
+  .phone-key:active {
+    transform: translateY(0);
+  }
+  .phone-key__icon {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: #fff;
+    color: var(--color-brand);
+  }
+
+  /* Boutons */
+  .btn {
+    display: inline-flex;
+    min-height: 3rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 999px;
+    padding: 0.75rem 1.4rem;
+    font-weight: 700;
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+  }
+  .btn:hover {
+    transform: translateY(-2px);
+  }
+  .btn:active {
+    transform: translateY(0);
+  }
+  .btn svg {
+    transition: transform 0.2s ease;
+  }
+  .btn:hover svg {
+    transform: translateX(3px);
+  }
+  /* Bouton principal (nom historique « lime ») : rouge NJ Autos, texte blanc. */
+  .btn-lime {
+    background: var(--color-brand);
+    color: #fff;
+    box-shadow: 0 10px 30px -12px rgb(209 15 18 / 0.7);
+  }
+  .btn-lime:hover {
+    background: var(--color-brand-dark);
+  }
+  .btn-white {
+    background: #fff;
+    color: var(--color-ink);
+  }
+  .btn-white:hover {
+    background: var(--color-sun);
+  }
+  .btn-ink {
+    background: var(--color-ink);
+    color: #fff;
+  }
+  .btn-ink:hover {
+    background: var(--color-ink-2);
+    box-shadow: 0 14px 30px -14px rgb(12 12 13 / 0.6);
+  }
+  .btn-outline {
+    border: 1.5px solid rgb(12 12 13 / 0.15);
+    background: #fff;
+    color: var(--color-ink);
+  }
+  .btn-outline:hover {
+    border-color: var(--color-ink);
+  }
+  .btn-glass {
+    border: 1px solid rgb(255 255 255 / 0.35);
+    background: rgb(255 255 255 / 0.12);
+    color: #fff;
+    backdrop-filter: blur(10px);
+  }
+  .btn-glass:hover {
+    background: rgb(255 255 255 / 0.2);
+  }
+
+  /* Cartes : bordure fine, légère élévation au survol. */
+  .card {
+    position: relative;
+    border-radius: 1.25rem;
+    border: 1px solid var(--color-line);
+    background: #fff;
+    padding: 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    border-color: rgb(209 15 18 / 0.35);
+    box-shadow: 0 24px 48px -28px rgb(12 12 13 / 0.35);
+  }
+  .card-dark {
+    position: relative;
+    border-radius: 1.25rem;
+    border: 1px solid rgb(255 255 255 / 0.1);
+    background: rgb(255 255 255 / 0.04);
+    padding: 1.5rem;
+    transition: transform 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+  }
+  .card-dark:hover {
+    transform: translateY(-4px);
+    border-color: rgb(209 15 18 / 0.45);
+    background: rgb(255 255 255 / 0.07);
+  }
+
+  /* Pastille d'icône */
+  .icon-tile {
+    display: inline-flex;
+    height: 3rem;
+    width: 3rem;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.9rem;
+    background: var(--color-ink);
+    color: var(--color-lime);
+    transition: transform 0.3s ease;
+  }
+  .card:hover .icon-tile,
+  .card-dark:hover .icon-tile {
+    transform: rotate(-6deg) scale(1.06);
+  }
+  .card-dark .icon-tile {
+    background: var(--color-lime);
+    color: var(--color-ink);
+  }
+}
+
+/* Bouton d'appel flottant (mobile). */
+.call-fab {
+  box-shadow: 0 12px 30px -8px rgb(12 12 13 / 0.55);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .call-fab__ring {
+    animation: call-ring 2.8s ease-out infinite;
+  }
+}
+
+@keyframes call-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgb(209 15 18 / 0.7);
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 18px rgb(209 15 18 / 0);
+  }
+}
+
+/* Texte éditorial */
+.prose-eco p,
+.prose-eco ul,
+.prose-eco ol {
+  margin-block: 0.85em;
+  line-height: 1.65;
+}
+.prose-eco ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.prose-eco ol {
+  list-style: decimal;
+  padding-left: 1.25rem;
+}
+.prose-eco li + li {
+  margin-top: 0.35em;
+}
+.prose-eco h2 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-top: 2rem;
+  line-height: 1.2;
+}
+.prose-eco h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-top: 1.5rem;
+}
+.prose-eco a {
+  color: var(--color-brand);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+
+/* ------------------------------------------------------------------ */
+/* Ambiances de sections                                               */
+/* ------------------------------------------------------------------ */
+.bg-mint-dots {
+  background-color: var(--color-surface);
+}
+.bg-sun-soft {
+  background-color: var(--color-surface);
+}
+.bg-ink-grid {
+  background-color: var(--color-ink);
+  background-image:
+    radial-gradient(60rem 30rem at 100% 0%, rgb(209 15 18 / 0.1), transparent 60%),
+    linear-gradient(rgb(255 255 255 / 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 0.035) 1px, transparent 1px);
+  background-size: auto, 48px 48px, 48px 48px;
+}
+/* Section « marque » : rouge du logo, texte blanc. */
+.bg-brand-glow {
+  background-color: #b50d10;
+  background-image:
+    radial-gradient(50rem 28rem at 0% 100%, rgb(255 255 255 / 0.08), transparent 60%),
+    radial-gradient(40rem 24rem at 100% 0%, rgb(255 60 50 / 0.45), transparent 65%);
+}
+
+.bg-hero-light {
+  background-color: var(--color-surface);
+  background-image:
+    radial-gradient(40rem 22rem at 95% 0%, rgb(209 15 18 / 0.1), transparent 60%),
+    linear-gradient(rgb(12 12 13 / 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(12 12 13 / 0.04) 1px, transparent 1px);
+  background-size: auto, 48px 48px, 48px 48px;
+}
+
+/* Texte en dégradé jaune (sur fond rouge ou noir) */
+.text-glow {
+  background: linear-gradient(90deg, #ffcf1a, #fff3b0 50%, #ffcf1a);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Sur-titre : point lumineux qui pulse */
+.pulse-dot {
+  position: relative;
+  display: inline-flex;
+  height: 0.5rem;
+  width: 0.5rem;
+  border-radius: 999px;
+  background: currentColor;
+}
+
+/* Bandeau défilant */
+.marquee {
+  display: flex;
+  width: max-content;
+}
+
+/* ------------------------------------------------------------------ */
+/* Animations (CSS seul). Sans "animation-timeline" : contenu affiché.  */
+/* ------------------------------------------------------------------ */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 55%;
+    }
+    .reveal-left {
+      animation: reveal-left linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 55%;
+    }
+    .reveal-zoom {
+      animation: reveal-zoom linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 65%;
+    }
+    /* Tracé progressif des icônes et illustrations SVG */
+    .draw :is(path, circle, ellipse, line, polyline, rect) {
+      stroke-dasharray: 240;
+      animation: draw linear both;
+      animation-timeline: view();
+      animation-range: entry 10% cover 40%;
+    }
+  }
+
+  .text-glow {
+    animation: shine 6s linear infinite;
+  }
+  .pulse-dot::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: currentColor;
+    animation: ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+  }
+  .marquee {
+    animation: marquee 32s linear infinite;
+  }
+  .flow {
+    animation: flow 1.2s linear infinite;
+  }
+  .float {
+    animation: float 5s ease-in-out infinite;
+  }
+  .drive {
+    animation: drive 9s ease-in-out infinite;
+  }
+  .ping-svg {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: ping-svg 2.4s ease-out infinite;
+  }
+  .pop {
+    animation: pop 0.35s ease-out;
+  }
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes reveal-left {
+  from {
+    opacity: 0;
+    transform: translateX(-24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes reveal-zoom {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes draw {
+  from {
+    stroke-dashoffset: 240;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}
+@keyframes ping {
+  75%,
+  100% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}
+@keyframes ping-svg {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes flow {
+  to {
+    stroke-dashoffset: -16;
+  }
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+@keyframes drive {
+  0% {
+    left: 0%;
+  }
+  45%,
+  55% {
+    left: calc(100% - 2.5rem);
+  }
+  100% {
+    left: 0%;
+  }
+}
+@keyframes pop {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.4;
+  }
+  60% {
+    transform: scale(1.04);
+  }
+  100% {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+/* Carte des zones */
+.zone-dep path {
+  transition: fill 0.3s ease, stroke-opacity 0.3s ease;
+}
+.zone-dep:hover path,
+.zone-dep:focus-visible path {
+  fill: #8f0a0d;
+  stroke-opacity: 0.9;
+}
+.zone-dep:hover .zone-dep__code {
+  fill-opacity: 0.3;
+}
+.zone-city__label {
+  paint-order: stroke;
+  stroke: #0c0c0d;
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+.zone-city__label--hover {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.zone-city:hover .zone-city__label--hover,
+.zone-city:focus-visible .zone-city__label--hover {
+  opacity: 1;
+}
+.zone-city:hover circle:last-of-type {
+  r: 7;
+}
+
+/* Illustration « service en préparation » */
+@media (prefers-reduced-motion: no-preference) {
+  .gear-spin {
+    animation: spin 9s linear infinite;
+  }
+  .gear-spin-reverse {
+    animation: spin 6s linear infinite reverse;
+  }
+  .progress-bar {
+    animation: progress 3.5s ease-in-out infinite alternate;
+  }
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes progress {
+  from {
+    width: 110px;
+  }
+  to {
+    width: 180px;
+  }
+}
+
+/* Articles du blog */
+.prose-article h2 {
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  margin-top: 3rem;
+  margin-bottom: 0.25rem;
+}
+.prose-article p {
+  line-height: 1.75;
+}
+.prose-article li {
+  line-height: 1.65;
+}
+
+/* ------------------------------------------------------------------------
+ * Hero « vol de drone » (accueil). Sans JavaScript : image fixe + texte.
+ * Avec la séquence (.is-live) : piste de défilement et scène collante.
+ * ---------------------------------------------------------------------- */
+.drone-stage {
+  position: relative;
+  height: calc(100svh - 4.5rem);
+  min-height: 560px;
+  overflow: hidden;
+}
+.drone-hero.is-live {
+  height: 330svh;
+}
+.drone-hero.is-live .drone-stage {
+  position: sticky;
+  top: 4.5rem;
+}
+@media (min-width: 900px) {
+  .drone-hero.is-live {
+    height: 400svh;
+  }
+}
+.drone-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: -10;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+.drone-canvas.is-ready {
+  opacity: 1;
+}
+.drone-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(120% 90% at 50% 45%, transparent 55%, rgb(5 5 5 / 0.5) 100%);
+}
+.drone-scrim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, rgb(12 12 13 / 0.82), rgb(12 12 13 / 0.45) 45%, rgb(12 12 13 / 0) 75%);
+}
+.drone-shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background:
+    linear-gradient(90deg, rgb(12 12 13 / 0.85), rgb(12 12 13 / 0.45) 42%, rgb(12 12 13 / 0) 70%),
+    linear-gradient(0deg, rgb(12 12 13 / 0.6), rgb(12 12 13 / 0) 40%);
+}
+@media (orientation: portrait) {
+  .drone-scrim {
+    background:
+      linear-gradient(180deg, rgb(12 12 13 / 0.8), rgb(12 12 13 / 0.35) 42%, rgb(12 12 13 / 0) 62%),
+      linear-gradient(0deg, rgb(12 12 13 / 0.7), rgb(12 12 13 / 0) 35%);
+  }
+  .drone-shade {
+    background:
+      linear-gradient(180deg, rgb(12 12 13 / 0.82), rgb(12 12 13 / 0.35) 40%, rgb(12 12 13 / 0) 60%),
+      linear-gradient(0deg, rgb(12 12 13 / 0.75), rgb(12 12 13 / 0) 38%);
+  }
+}
+
+.drone-beat-scrim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(75% 38% at 50% 22%, rgb(10 10 10 / 0.6), rgb(10 10 10 / 0.2) 60%, transparent 85%);
+}
+
+.drone-open,
+.drone-land {
+  position: absolute;
+  inset: 0;
+  margin: 0 auto;
+  display: flex;
+  max-width: 72rem;
+  flex-direction: column;
+  padding: 1.75rem 1rem 1.5rem;
+  text-shadow: 0 2px 16px rgb(0 0 0 / 0.35);
+}
+@media (min-width: 640px) {
+  .drone-open,
+  .drone-land {
+    padding: 3.5rem 1.5rem 2.5rem;
+  }
+}
+.drone-kicker {
+  display: none;
+  align-self: flex-start;
+  border: 1px solid rgb(255 255 255 / 0.18);
+  border-radius: 999px;
+  background: rgb(12 12 13 / 0.35);
+  padding: 0.35rem 0.85rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgb(255 255 255 / 0.88);
+  text-shadow: none;
+}
+@media (min-width: 640px) {
+  .drone-kicker {
+    display: inline-block;
+  }
+}
+.drone-title {
+  max-width: 44rem;
+  font-size: 2.3rem;
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+}
+@media (min-width: 640px) {
+  .drone-title {
+    margin-top: 1.25rem;
+    font-size: 3.75rem;
+  }
+}
+@media (min-width: 1024px) {
+  .drone-title {
+    font-size: 4.4rem;
+  }
+}
+.drone-glow {
+  color: var(--color-lime);
+  text-shadow: 0 0 34px rgb(209 15 18 / 0.55);
+}
+.drone-title-sub {
+  margin-top: 0.5rem;
+  display: block;
+  font-size: 0.5em;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: rgb(255 255 255 / 0.92);
+}
+.drone-lead {
+  margin-top: 1.1rem;
+  max-width: 36rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: rgb(255 255 255 / 0.86);
+}
+.drone-lead strong {
+  color: #fff;
+}
+@media (min-width: 640px) {
+  .drone-lead {
+    font-size: 1.125rem;
+  }
+}
+.drone-ctas {
+  margin-top: auto;
+  display: grid;
+  gap: 0.75rem;
+  padding-top: 2rem;
+  text-shadow: none;
+}
+@media (min-width: 640px) {
+  .drone-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 2rem;
+    padding-top: 0;
+  }
+}
+
+.drone-beat {
+  position: absolute;
+  inset: 16% 1.5rem auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+}
+.drone-beat-title {
+  font-size: clamp(1.9rem, 5.4vw, 4rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.045em;
+  text-shadow: 0 4px 30px rgb(0 0 0 / 0.55);
+}
+.drone-beat-title em {
+  font-style: normal;
+  color: var(--color-lime);
+}
+.drone-beat-sub {
+  margin-top: 0.65rem;
+  max-width: 30rem;
+  font-size: clamp(0.95rem, 1.6vw, 1.15rem);
+  color: rgb(255 255 255 / 0.9);
+  text-shadow: 0 2px 14px rgb(0 0 0 / 0.6);
+}
+.drone-land {
+  opacity: 0;
+}
+.drone-land-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+}
+@media (min-width: 640px) {
+  .drone-land-title {
+    font-size: 3.6rem;
+  }
+}
+.drone-land-text {
+  margin-top: 1rem;
+  max-width: 34rem;
+  line-height: 1.6;
+  color: rgb(255 255 255 / 0.88);
+}
+
+.drone-cue,
+.drone-alt {
+  display: none;
+}
+.drone-hero.is-live .drone-cue {
+  position: absolute;
+  bottom: 1.25rem;
+  left: 50%;
+  display: flex;
+  transform: translateX(-50%);
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+@media (max-width: 639px) {
+  .drone-hero.is-live .drone-cue {
+    display: none;
+  }
+}
+.drone-cue i {
+  position: relative;
+  width: 1px;
+  height: 44px;
+  overflow: hidden;
+  background: linear-gradient(rgb(255 255 255 / 0.9), transparent);
+}
+.drone-cue i::after {
+  content: "";
+  position: absolute;
+  left: -1px;
+  width: 3px;
+  height: 14px;
+  border-radius: 2px;
+  background: var(--color-lime);
+  box-shadow: 0 0 8px var(--color-lime);
+  animation: drone-drop 1.6s infinite;
+}
+@keyframes drone-drop {
+  from {
+    top: -14px;
+  }
+  to {
+    top: 44px;
+  }
+}
+@media (min-width: 1024px) {
+  .drone-hero.is-live .drone-alt {
+    position: absolute;
+    top: 50%;
+    right: 2rem;
+    display: flex;
+    transform: translateY(-50%);
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.35rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-variant-numeric: tabular-nums;
+    color: rgb(255 255 255 / 0.8);
+    pointer-events: none;
+  }
+}
+.drone-alt b {
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  color: #fff;
+}
+.drone-alt-rec {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.drone-alt-rec::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ff4b3e;
+  animation: drone-blink 1.2s infinite;
+}
+@keyframes drone-blink {
+  50% {
+    opacity: 0.2;
+  }
+}
+.drone-alt-bar {
+  position: relative;
+  width: 2px;
+  height: 120px;
+  border-radius: 2px;
+  background: rgb(255 255 255 / 0.18);
+}
+.drone-alt-bar i {
+  position: absolute;
+  left: -3px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-lime);
+  box-shadow: 0 0 10px var(--color-lime);
+  transform: translateY(-50%);
+}
