@@ -64,7 +64,7 @@ export default async function SectorPage({ params }: PageProps<"/zones-intervent
   const crumbs: Crumb[] = [{ name: pages.zones.label, path: pages.zones.path }];
   const depSector =
     sector.kind === "city" ? sectors.find((s) => s.kind === "department" && s.department?.code === sector.department?.code) : undefined;
-  if (depSector && isSectorRenderable(depSector)) crumbs.push({ name: depSector.name, path: sectorPath(depSector) });
+  if (depSector && isSectorRenderable(depSector)) crumbs.push({ name: `${depSector.name} (${depSector.department?.code})`, path: sectorPath(depSector) });
   crumbs.push({ name: sector.name, path: sectorPath(sector) });
 
   const related = sector.related
