@@ -108,8 +108,8 @@ async function Content({ searchParams }: { searchParams: Promise<SP> }) {
               return (
                 <g key={dep.code}>
                   <title>{`${DEPS[dep.code]} : ${n}`}</title>
-                  <path d={dep.d} fill="#d10f12" fillOpacity={0.06 + 0.5 * (n / maxDep)} stroke="#7a080a" strokeOpacity="0.45" strokeWidth="1.5" strokeLinejoin="round" />
-                  <text x={dep.label[0]} y={dep.label[1]} textAnchor="middle" fill="#7a080a" fillOpacity="0.35" fontSize="26" fontWeight="800">
+                  <path d={dep.d} fill="#8c6a00" fillOpacity={0.06 + 0.5 * (n / maxDep)} stroke="#4f3c00" strokeOpacity="0.45" strokeWidth="1.5" strokeLinejoin="round" />
+                  <text x={dep.label[0]} y={dep.label[1]} textAnchor="middle" fill="#4f3c00" fillOpacity="0.35" fontSize="26" fontWeight="800">
                     {dep.code}
                   </text>
                 </g>

@@ -42,7 +42,7 @@ export function RequestSteps({
               x2="100"
               y2="1"
               className="flow"
-              stroke={dark ? "#ffcf1a" : "#d10f12"}
+              stroke={dark ? "#f6c90e" : "#8c6a00"}
               strokeOpacity="0.6"
               strokeWidth="2"
               strokeDasharray="1.5 1.5"

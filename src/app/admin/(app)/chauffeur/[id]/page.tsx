@@ -119,7 +119,7 @@ async function Mission({ params }: { params: Promise<{ id: string }> }) {
             {DOCUMENTS.map((doc) => (
               <li key={doc.key}>
                 <label className="flex cursor-pointer items-center gap-3 rounded-2xl bg-surface p-3">
-                  <input type="checkbox" name={doc.key} defaultChecked={Boolean(d.documents?.[doc.key])} className="h-6 w-6 accent-[#d10f12]" />
+                  <input type="checkbox" name={doc.key} defaultChecked={Boolean(d.documents?.[doc.key])} className="h-6 w-6 accent-[#8c6a00]" />
                   <span className="font-medium">{doc.label}</span>
                 </label>
               </li>

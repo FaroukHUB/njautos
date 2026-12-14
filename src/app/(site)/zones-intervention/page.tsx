@@ -103,7 +103,7 @@ export default function ZonesPage() {
                   className="reveal scroll-mt-28 overflow-hidden rounded-3xl border border-line bg-white"
                 >
                   <header className="bg-ink-grid flex items-center gap-4 px-6 py-5 text-white">
-                    <span className="flex h-12 w-14 shrink-0 items-center justify-center rounded-xl bg-brand text-lg font-bold text-white">
+                    <span className="flex h-12 w-14 shrink-0 items-center justify-center rounded-xl bg-ink text-lg font-bold text-lime">
                       {d.code}
                     </span>
                     <div className="min-w-0 flex-1">

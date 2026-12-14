@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 /*
- * Identité visuelle NJ Autos : fond blanc, noir, rouge du logo et touches de
- * jaune. Contrastes AA : rouge #c8102e sur blanc, texte blanc sur rouge,
- * texte noir sur jaune #ffcf1a.
+ * Identité visuelle NJ Autos (logo noir, argent et or) : blanc, noir, gris et
+ * touches de doré. Contrastes AA : or foncé #8c6a00 sur blanc (texte),
+ * texte noir sur or vif #f6c90e (boutons), or vif sur noir.
  */
 @theme {
   --font-sans: var(--font-barlow), ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
@@ -16,22 +16,22 @@
   --color-surface: #f6f6f7;
   --color-paper: #ffffff;
 
-  --color-brand: #d10f12;
-  --color-brand-dark: #a60b0e;
-  --color-brand-deep: #7a080a;
+  --color-brand: #8c6a00;
+  --color-brand-dark: #6f5400;
+  --color-brand-deep: #4f3c00;
   --color-forest: #121214;
-  --color-brand-bright: #ffcf1a;
-  --color-lime: #ffcf1a;
-  --color-lime-2: #ffdb4d;
-  --color-brand-soft: #fdeeee;
+  --color-brand-bright: #f6c90e;
+  --color-lime: #f6c90e;
+  --color-lime-2: #ffd93d;
+  --color-brand-soft: #fbf5e1;
 
-  /* Anciens noms conservés, ramenés au jaune / neutre. */
-  --color-signal: #ffcf1a;
+  /* Anciens noms conservés, ramenés au doré / neutre. */
+  --color-signal: #f6c90e;
   --color-mint: #f6f6f7;
   --color-mint-2: #ececee;
-  --color-sun: #fff8db;
-  --color-sun-2: #fff1b8;
-  --color-warn-soft: #fff8db;
+  --color-sun: #fbf5e1;
+  --color-sun-2: #f6e9bb;
+  --color-warn-soft: #fbf5e1;
 
   --color-danger: #b42318;
   --color-danger-soft: #fdecea;
@@ -55,7 +55,7 @@ body {
 
 /* Focus visible, net et cohérent sur tous les éléments interactifs. */
 :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
-  outline: 3px solid #d10f12;
+  outline: 3px solid #8c6a00;
   outline-offset: 2px;
   border-radius: 6px;
 }
@@ -77,16 +77,16 @@ body {
     display: inline-flex;
     align-items: center;
     border-radius: 999px;
-    background: var(--color-brand);
-    color: #fff;
+    background: var(--color-lime);
+    color: var(--color-ink);
     text-decoration: none;
-    box-shadow: 0 10px 30px -10px rgb(209 15 18 / 0.6);
+    box-shadow: 0 10px 30px -10px rgb(246 201 14 / 0.55);
     transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
   }
   .phone-key:hover {
-    background: var(--color-brand-dark);
+    background: var(--color-lime-2);
     transform: translateY(-2px);
-    box-shadow: 0 16px 36px -12px rgb(209 15 18 / 0.75);
+    box-shadow: 0 16px 36px -12px rgb(246 201 14 / 0.7);
   }
   .phone-key:active {
     transform: translateY(0);
@@ -97,8 +97,8 @@ body {
     align-items: center;
     justify-content: center;
     border-radius: 999px;
-    background: #fff;
-    color: var(--color-brand);
+    background: var(--color-ink);
+    color: var(--color-lime);
   }
 
   /* Boutons */
@@ -125,14 +125,14 @@ body {
   .btn:hover svg {
     transform: translateX(3px);
   }
-  /* Bouton principal (nom historique « lime ») : rouge NJ Autos, texte blanc. */
+  /* Bouton principal (nom historique « lime ») : doré NJ Autos, texte noir. */
   .btn-lime {
-    background: var(--color-brand);
-    color: #fff;
-    box-shadow: 0 10px 30px -12px rgb(209 15 18 / 0.7);
+    background: var(--color-lime);
+    color: var(--color-ink);
+    box-shadow: 0 10px 30px -12px rgb(246 201 14 / 0.6);
   }
   .btn-lime:hover {
-    background: var(--color-brand-dark);
+    background: var(--color-lime-2);
   }
   .btn-white {
     background: #fff;
@@ -178,7 +178,7 @@ body {
   }
   .card:hover {
     transform: translateY(-4px);
-    border-color: rgb(209 15 18 / 0.35);
+    border-color: rgb(140 106 0 / 0.35);
     box-shadow: 0 24px 48px -28px rgb(12 12 13 / 0.35);
   }
   .card-dark {
@@ -191,7 +191,7 @@ body {
   }
   .card-dark:hover {
     transform: translateY(-4px);
-    border-color: rgb(209 15 18 / 0.45);
+    border-color: rgb(246 201 14 / 0.45);
     background: rgb(255 255 255 / 0.07);
   }
 
@@ -231,11 +231,11 @@ body {
 
 @keyframes call-ring {
   0% {
-    box-shadow: 0 0 0 0 rgb(209 15 18 / 0.7);
+    box-shadow: 0 0 0 0 rgb(246 201 14 / 0.7);
   }
   70%,
   100% {
-    box-shadow: 0 0 0 18px rgb(209 15 18 / 0);
+    box-shadow: 0 0 0 18px rgb(246 201 14 / 0);
   }
 }
 
@@ -287,31 +287,31 @@ body {
 .bg-ink-grid {
   background-color: var(--color-ink);
   background-image:
-    radial-gradient(60rem 30rem at 100% 0%, rgb(209 15 18 / 0.1), transparent 60%),
+    radial-gradient(60rem 30rem at 100% 0%, rgb(246 201 14 / 0.08), transparent 60%),
     linear-gradient(rgb(255 255 255 / 0.035) 1px, transparent 1px),
     linear-gradient(90deg, rgb(255 255 255 / 0.035) 1px, transparent 1px);
   background-size: auto, 48px 48px, 48px 48px;
 }
-/* Section « marque » : rouge du logo, texte blanc. */
+/* Section « marque » : noir du logo, reflets dorés, texte blanc. */
 .bg-brand-glow {
-  background-color: #b50d10;
+  background-color: #111113;
   background-image:
-    radial-gradient(50rem 28rem at 0% 100%, rgb(255 255 255 / 0.08), transparent 60%),
-    radial-gradient(40rem 24rem at 100% 0%, rgb(255 60 50 / 0.45), transparent 65%);
+    radial-gradient(50rem 28rem at 0% 100%, rgb(255 255 255 / 0.06), transparent 60%),
+    radial-gradient(40rem 24rem at 100% 0%, rgb(246 201 14 / 0.22), transparent 65%);
 }
 
 .bg-hero-light {
   background-color: var(--color-surface);
   background-image:
-    radial-gradient(40rem 22rem at 95% 0%, rgb(209 15 18 / 0.1), transparent 60%),
+    radial-gradient(40rem 22rem at 95% 0%, rgb(246 201 14 / 0.14), transparent 60%),
     linear-gradient(rgb(12 12 13 / 0.04) 1px, transparent 1px),
     linear-gradient(90deg, rgb(12 12 13 / 0.04) 1px, transparent 1px);
   background-size: auto, 48px 48px, 48px 48px;
 }
 
-/* Texte en dégradé jaune (sur fond rouge ou noir) */
+/* Texte en dégradé doré (sur fond noir) */
 .text-glow {
-  background: linear-gradient(90deg, #ffcf1a, #fff3b0 50%, #ffcf1a);
+  background: linear-gradient(90deg, #f6c90e, #fff1a8 50%, #f6c90e);
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
@@ -507,7 +507,7 @@ body {
 }
 .zone-dep:hover path,
 .zone-dep:focus-visible path {
-  fill: #8f0a0d;
+  fill: #4f3c00;
   stroke-opacity: 0.9;
 }
 .zone-dep:hover .zone-dep__code {
@@ -705,7 +705,7 @@ body {
 }
 .drone-glow {
   color: var(--color-lime);
-  text-shadow: 0 0 34px rgb(209 15 18 / 0.55);
+  text-shadow: 0 0 34px rgb(246 201 14 / 0.55);
 }
 .drone-title-sub {
   margin-top: 0.5rem;

@@ -56,7 +56,7 @@ export function PhoneBig({
         )}
       </span>
       <span className="flex flex-col items-start leading-none">
-        {label ? <span className={`${s.cap} font-semibold uppercase tracking-[0.14em] text-white/85`}>{label}</span> : null}
+        {label ? <span className={`${s.cap} font-semibold uppercase tracking-[0.14em] text-ink/70`}>{label}</span> : null}
         <span className={`${s.num} mt-1 whitespace-nowrap font-bold tracking-tight tabular-nums`}>
           {company.phone.value}
         </span>

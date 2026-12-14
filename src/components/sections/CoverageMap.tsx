@@ -38,8 +38,8 @@ export function CoverageMap({
     >
       <defs>
         <radialGradient id="zm-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#d10f12" stopOpacity="0.35" />
-          <stop offset="100%" stopColor="#d10f12" stopOpacity="0" />
+          <stop offset="0%" stopColor="#f6c90e" stopOpacity="0.3" />
+          <stop offset="100%" stopColor="#f6c90e" stopOpacity="0" />
         </radialGradient>
       </defs>
 
@@ -67,8 +67,8 @@ export function CoverageMap({
       })}
 
       {/* Rayon indicatif de 200 km autour des Mureaux */}
-      <circle cx={bx} cy={by} r={radius} fill="none" stroke="#ffcf1a" strokeOpacity="0.55" strokeWidth="2" strokeDasharray="8 10" />
-      <text x={bx} y={by - radius - 10} textAnchor="middle" fill="#ffcf1a" fillOpacity="0.85" fontSize="18" fontWeight="700">
+      <circle cx={bx} cy={by} r={radius} fill="none" stroke="#f6c90e" strokeOpacity="0.55" strokeWidth="2" strokeDasharray="8 10" />
+      <text x={bx} y={by - radius - 10} textAnchor="middle" fill="#f6c90e" fillOpacity="0.85" fontSize="18" fontWeight="700">
         200 km
       </text>
 
@@ -82,12 +82,12 @@ export function CoverageMap({
           <Link key={c.slug} href={sectorPath(c)} aria-label={`Enlèvement d'épave ${c.locative}`} className="zone-city">
             <title>{`Enlèvement d'épave ${c.locative}`}</title>
             {labelled ? <circle cx={x} cy={y} r="22" fill="url(#zm-glow)" /> : null}
-            <circle className="ping-svg" style={{ animationDelay: `${(i % 8) * 0.3}s` }} cx={x} cy={y} r="6" fill="#ff3b30" fillOpacity="0.45" />
+            <circle className="ping-svg" style={{ animationDelay: `${(i % 8) * 0.3}s` }} cx={x} cy={y} r="6" fill="#d9d9de" fillOpacity="0.45" />
             <circle
               cx={x}
               cy={y}
               r={isBase ? 7 : labelled ? 5 : 3.5}
-              fill={isBase ? "#ffcf1a" : "#ff3b30"}
+              fill={isBase ? "#f6c90e" : "#d9d9de"}
               stroke="#0c0c0d"
               strokeWidth="1.5"
             />
@@ -110,7 +110,7 @@ export function CoverageMap({
           const ly = side === "b" ? y + 22 : side === "t" ? y - 11 : y + 5;
           const anchor = side === "l" ? "end" : side === "r" ? "start" : "middle";
           return (
-            <text key={c.slug} x={lx} y={ly} textAnchor={anchor} fill={c.slug === "les-mureaux" ? "#ffcf1a" : "#fff"} fontSize="16" fontWeight="700" className="zone-city__label">
+            <text key={c.slug} x={lx} y={ly} textAnchor={anchor} fill={c.slug === "les-mureaux" ? "#f6c90e" : "#fff"} fontSize="16" fontWeight="700" className="zone-city__label">
               {c.name}
             </text>
           );

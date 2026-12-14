@@ -105,7 +105,7 @@ export function localBusinessJsonLd() {
     "@type": "AutomotiveBusiness",
     name: company.brandName,
     url: `${siteUrl}/`,
-    image: `${siteUrl}/logo-njautos-600.png`,
+    image: `${siteUrl}/logo-njautos-full.webp`,
     ...(company.phone ? { telephone: company.phone.e164 } : {}),
     ...(company.email ? { email: company.email.value } : {}),
     address: { "@type": "PostalAddress", addressLocality: "Les Mureaux", postalCode: "78130", addressRegion: "Île-de-France", addressCountry: "FR" },

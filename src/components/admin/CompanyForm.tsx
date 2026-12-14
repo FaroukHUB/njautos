@@ -36,7 +36,7 @@ export function CompanyForm({ company }: { company: Company }) {
         <input name="payment_days" type="number" min={0} max={60} defaultValue={company.payment_days} className={inputClass} />
       </label>
       <label className="flex items-center gap-3 rounded-2xl bg-surface p-4 sm:col-span-2">
-        <input type="checkbox" name="tva_franchise" defaultChecked={company.tva_franchise} className="h-6 w-6 accent-[#d10f12]" />
+        <input type="checkbox" name="tva_franchise" defaultChecked={company.tva_franchise} className="h-6 w-6 accent-[#8c6a00]" />
         <span>
           <span className="block font-semibold">Franchise en base de TVA</span>
           <span className="block text-sm text-ink-3">

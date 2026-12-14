@@ -10,7 +10,7 @@ export function Header() {
   const tel = contactHref();
   const whatsapp = tel?.startsWith("https://wa.me/");
   return (
-    <header className="sticky top-0 z-30 border-b border-ink/5 bg-paper/90 backdrop-blur-xl supports-[backdrop-filter]:bg-paper/75">
+    <header className="sticky top-0 z-30 border-b border-lime/25 bg-ink">
       <a
         href="#contenu"
         className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-2 focus:z-50 focus:rounded focus:bg-ink focus:px-4 focus:py-2 focus:text-white"
@@ -25,7 +25,7 @@ export function Header() {
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  className="whitespace-nowrap rounded-full px-3 py-2 text-[0.9rem] font-medium text-ink-2 transition-colors hover:bg-surface hover:text-ink"
+                  className="whitespace-nowrap rounded-full px-3 py-2 text-[0.9rem] font-medium text-white/85 transition-colors hover:bg-white/10 hover:text-lime"
                 >
                   {item.label}
                 </Link>
@@ -39,12 +39,12 @@ export function Header() {
               href={tel}
               placement="header"
               ariaLabel={whatsapp ? `Écrire sur WhatsApp au ${company.phone.value}` : `Appeler le ${company.phone.value}`}
-              className="phone-key gap-2 px-3 py-2 sm:gap-2.5 sm:py-1.5 sm:pl-1.5 sm:pr-4"
+              className="phone-key h-11 w-11 justify-center sm:h-auto sm:w-auto sm:justify-start sm:gap-2.5 sm:py-1.5 sm:pl-1.5 sm:pr-4"
             >
-              <span className="phone-key__icon hidden h-8 w-8 sm:inline-flex" aria-hidden="true">
+              <span className="phone-key__icon h-8 w-8 bg-transparent text-ink sm:bg-ink sm:text-lime" aria-hidden="true">
                 {whatsapp ? <WhatsAppIcon className="h-4 w-4" /> : <PhoneIcon className="h-4 w-4" />}
               </span>
-              <span className="whitespace-nowrap text-[0.9rem] font-bold tabular-nums sm:text-base">
+              <span className="hidden whitespace-nowrap text-base font-bold tabular-nums sm:inline">
                 {company.phone.value}
               </span>
             </CallLink>
