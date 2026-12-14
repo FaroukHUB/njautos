@@ -242,6 +242,10 @@ export const citiesNormandie: Sector[] = [
         q: "L'enlèvement est-il gratuit malgré la distance ?",
         a: "Oui, pour un véhicule complet et accessible.",
       },
+      {
+        q: "Ma voiture est dans la ville haute du Havre : est-ce plus compliqué ?",
+        a: "Parfois, à cause des rues en pente. Indiquez la rue et si la voiture freine encore : on prépare le chargement en conséquence.",
+      },
     ],
     related: ["rouen", "caen"],
     local: {
@@ -251,6 +255,7 @@ export const citiesNormandie: Sector[] = [
         paragraphs: [
           "Le Havre est divisée entre la ville basse, reconstruite après la guerre avec de larges avenues, et la ville haute, sur le plateau, plus pavillonnaire. Le port et ses zones industrielles occupent une grande partie de l'estuaire.",
           "Les larges avenues de la ville basse facilitent le chargement. Sur le plateau, il faut parfois préciser la rue et l'accès. Pour les entreprises du port, des enlèvements groupés sont possibles.",
+          "Le Havre a été reconstruit après la guerre par Auguste Perret : le centre, classé au patrimoine mondial, est fait de larges avenues en béton, faciles pour un camion plateau. La ville haute, reliée par des rues en pente et un funiculaire, est plus résidentielle. Le port et sa zone industrielle s'étendent le long de l'estuaire, à l'est.",
         ],
       },
       situations: {
@@ -294,6 +299,10 @@ export const citiesNormandie: Sector[] = [
         q: "Faites-vous du dépannage d'urgence à Caen ?",
         a: "Non, la distance est trop grande. Nous intervenons pour les épaves, le remorquage planifié et le rachat.",
       },
+      {
+        q: "Pouvez-vous enlever une voiture d'étudiant restée sur le campus de Caen ?",
+        a: "Oui, si le titulaire de la carte grise donne son accord et signe les documents, même à distance. Le campus a ses propres règles d'accès : prévenez le service concerné avant le passage.",
+      },
     ],
     related: ["le-havre", "alencon", "saint-lo"],
     local: {
@@ -303,6 +312,7 @@ export const citiesNormandie: Sector[] = [
         paragraphs: [
           "Caen est une grande ville universitaire, avec des quartiers d'immeubles, un centre reconstruit après la guerre et une périphérie pavillonnaire. Beaucoup d'étudiants y laissent une voiture en fin d'études.",
           "Comme la ville est loin de notre base, nous organisons les interventions par tournée. Un créneau souple permet de vous proposer une date plus rapidement.",
+          "Caen a été en grande partie reconstruite après 1944 : le centre aux immeubles de pierre claire côtoie des quartiers plus récents comme la Grâce-de-Dieu, le Chemin Vert ou la Pierre-Heuzé. Le boulevard périphérique fait le tour de la ville et dessert les communes voisines, Hérouville-Saint-Clair en tête. C'est par là qu'arrive la dépanneuse, ce qui rend les quartiers proches du périphérique plus simples à desservir.",
         ],
       },
       situations: {
@@ -346,6 +356,10 @@ export const citiesNormandie: Sector[] = [
         q: "Une vieille voiture est dans ma grange depuis des années : la reprenez-vous ?",
         a: "Oui. Si elle est complète, l'enlèvement est gratuit. Sinon, les conditions vous sont annoncées avant le déplacement.",
       },
+      {
+        q: "Intervenez-vous du côté de la Sarthe, autour d'Alençon ?",
+        a: "Oui. L'agglomération déborde sur la Sarthe (Saint-Germain-du-Corbéis, Arçonnay) : on intervient de part et d'autre, sur rendez-vous.",
+      },
     ],
     related: ["caen", "le-mans", "chartres"],
     local: {
@@ -355,6 +369,7 @@ export const citiesNormandie: Sector[] = [
         paragraphs: [
           "Alençon est une ville moyenne, entourée de campagnes et de forêts. Les véhicules hors d'usage s'y trouvent souvent sur des propriétés privées, dans des cours ou des granges.",
           "Les interventions sont planifiées, parfois en tournée avec la Sarthe voisine. Une bonne description de l'accès permet d'enlever le véhicule du premier coup.",
+          "Alençon est la préfecture de l'Orne, à la limite de la Sarthe. Le centre ancien, autour de la place du Palais et de la Grande Rue, a des rues étroites ; le quartier de Perseigne, au nord-est, et celui de Courteille ont davantage d'immeubles avec parkings. Les communes voisines, comme Damigny ou Saint-Germain-du-Corbéis, sont reliées par une rocade, et l'A28 passe à l'est de la ville.",
         ],
       },
       situations: {
@@ -398,6 +413,10 @@ export const citiesNormandie: Sector[] = [
         q: "L'enlèvement est-il gratuit dans la Manche ?",
         a: "Oui, pour un véhicule complet et accessible.",
       },
+      {
+        q: "Pouvez-vous venir dans un hameau autour de Saint-Lô ?",
+        a: "Oui, sur rendez-vous. Donnez le lieu-dit, la commune déléguée s'il y en a une, et un repère visible depuis la route.",
+      },
     ],
     related: ["caen", "laval"],
     local: {
@@ -407,6 +426,7 @@ export const citiesNormandie: Sector[] = [
         paragraphs: [
           "Saint-Lô est une ville moyenne, entourée par le bocage normand. Les véhicules à enlever sont souvent dans des fermes ou des propriétés rurales, au bout de chemins bordés de haies.",
           "Nous ne promettons pas d'intervention rapide à Saint-Lô : la distance ne le permet pas. En revanche, pour une épave, un rachat ou un remorquage planifié, nous organisons le déplacement avec vous.",
+          "Saint-Lô, presque entièrement détruite en 1944, a été reconstruite sur son éperon rocheux au-dessus de la Vire. Le centre est perché, avec des rues qui descendent vers la rivière ; la périphérie, vers Agneaux ou Saint-Georges-Montcocq, est plus plate. Autour, le bocage est fait de petites routes et de chemins creux, ce qui demande une description précise de l'accès.",
         ],
       },
       situations: {
