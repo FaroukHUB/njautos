@@ -318,29 +318,41 @@ export default function HomePage() {
               <PhoneBig placement="home-interventions" size="md" caption="Une intervention ?" />
             </div>
           </div>
-          <div className="reveal grid grid-cols-2 gap-3 sm:grid-cols-3">
-            <video
-              className="col-span-1 row-span-2 aspect-[9/16] h-full w-full rounded-2xl object-cover"
-              src="/images/interventions/chargement-plateau.mp4"
-              poster="/images/interventions/chargement-plateau-poster.jpg"
-              autoPlay
-              muted
-              loop
-              playsInline
-              preload="none"
-              aria-label="Une voiture chargée sur le plateau de la dépanneuse NJ Autos, sous la pluie"
-            />
-            {INTERVENTION_PHOTOS.map((ph) => (
-              <Image
-                key={ph.src}
-                src={ph.src}
-                alt={ph.alt}
-                width={ph.width}
-                height={ph.height}
-                sizes="(min-width: 1024px) 18vw, 45vw"
-                className="aspect-[4/5] h-full w-full rounded-2xl object-cover"
-              />
-            ))}
+          <div className="reveal min-w-0">
+            {/* Téléphone : carrousel horizontal au doigt. Tablette et ordinateur : grille. */}
+            <ul
+              className="-mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0 sm:pb-0 [&::-webkit-scrollbar]:hidden"
+              aria-label="Photos et vidéo de nos interventions"
+            >
+              <li className="w-[78%] shrink-0 snap-center sm:row-span-2 sm:w-auto">
+                <video
+                  className="aspect-[3/4] h-full w-full rounded-2xl object-cover sm:aspect-[9/16]"
+                  src="/images/interventions/chargement-plateau.mp4"
+                  poster="/images/interventions/chargement-plateau-poster.jpg"
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="none"
+                  aria-label="Une voiture chargée sur le plateau de la dépanneuse NJ Autos, sous la pluie"
+                />
+              </li>
+              {INTERVENTION_PHOTOS.map((ph) => (
+                <li key={ph.src} className="w-[78%] shrink-0 snap-center sm:w-auto">
+                  <Image
+                    src={ph.src}
+                    alt={ph.alt}
+                    width={ph.width}
+                    height={ph.height}
+                    sizes="(min-width: 1024px) 18vw, (min-width: 640px) 30vw, 78vw"
+                    className="aspect-[3/4] h-full w-full rounded-2xl object-cover sm:aspect-[4/5]"
+                  />
+                </li>
+              ))}
+            </ul>
+            <p className="mt-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-white/55 sm:hidden" aria-hidden="true">
+              Faites glisser <span className="text-lime">→</span>
+            </p>
           </div>
         </div>
       </Section>
