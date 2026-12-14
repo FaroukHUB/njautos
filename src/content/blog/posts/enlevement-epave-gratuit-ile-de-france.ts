@@ -16,11 +16,11 @@ export const enlevementEpaveGratuitIdf: Post = {
   date: "2026-12-13",
   sourcesCheckedOn: "13 décembre 2026",
   cover: {
-    src: "/images/interventions/kadjar.webp",
-    alt: "Un SUV accidenté chargé sur le plateau de la dépanneuse NJ Autos",
-    caption: "Une intervention NJ Autos : véhicule accidenté chargé sur plateau (plaque floutée).",
-    width: 1166,
-    height: 1600,
+    src: "/images/blog/enlevement-epave-gratuit-ile-de-france.webp",
+    alt: "Compartiment moteur d'une voiture grise, capot ouvert, moteur et équipements en place",
+    caption: "Un véhicule complet, moteur en place : la condition d'un enlèvement gratuit (image d'illustration).",
+    width: 1448,
+    height: 814,
   },
   keyPoints: {
     title: "L'essentiel",

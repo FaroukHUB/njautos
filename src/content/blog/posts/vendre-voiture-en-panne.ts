@@ -15,11 +15,11 @@ export const vendreVoitureEnPanne: Post = {
   author: "NJ Autos",
   date: "2026-12-11",
   cover: {
-    src: "/images/interventions/volvo.webp",
-    alt: "Un SUV noir chargé sur le plateau de la dépanneuse NJ Autos",
-    caption: "Un véhicule chargé par NJ Autos (photo réelle, plaque floutée).",
-    width: 900,
-    height: 1600,
+    src: "/images/blog/vendre-voiture-en-panne.webp",
+    alt: "Avant d'une voiture grise accidentée, pare-chocs et aile enfoncés",
+    caption: "Une voiture accidentée garde souvent une valeur de rachat (image d'illustration).",
+    width: 1672,
+    height: 940,
   },
   keyPoints: {
     title: "Pour décider vite",

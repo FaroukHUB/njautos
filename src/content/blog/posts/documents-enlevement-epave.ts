@@ -16,11 +16,11 @@ export const documentsEnlevementEpave: Post = {
   date: "2026-12-12",
   sourcesCheckedOn: "13 décembre 2026",
   cover: {
-    src: "/images/interventions/vivaro.webp",
-    alt: "Un utilitaire blanc chargé sur la dépanneuse NJ Autos au pied d'une résidence",
-    caption: "Un utilitaire enlevé par NJ Autos (photo réelle).",
-    width: 1200,
-    height: 1296,
+    src: "/images/blog/documents-enlevement-epave.webp",
+    alt: "Documents administratifs, stylo et clé de voiture posés sur une table en bois",
+    caption: "Carte grise, cession et pièce d'identité : le dossier à préparer (image d'illustration).",
+    width: 1448,
+    height: 814,
   },
   keyPoints: {
     title: "La liste en bref",
