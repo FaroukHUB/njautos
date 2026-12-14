@@ -15,13 +15,6 @@ export const enlevementEpaveGratuitIdf: Post = {
   author: "NJ Autos",
   date: "2026-12-13",
   sourcesCheckedOn: "13 décembre 2026",
-  cover: {
-    src: "/images/blog/enlevement-epave-gratuit-ile-de-france.webp",
-    alt: "Compartiment moteur d'une voiture grise, capot ouvert, moteur et équipements en place",
-    caption: "Un véhicule complet, moteur en place : la condition d'un enlèvement gratuit (image d'illustration).",
-    width: 1448,
-    height: 814,
-  },
   keyPoints: {
     title: "L'essentiel",
     highlight: "Gratuit si le véhicule est complet et accessible.",

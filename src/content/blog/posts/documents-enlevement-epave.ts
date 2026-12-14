@@ -15,13 +15,6 @@ export const documentsEnlevementEpave: Post = {
   author: "NJ Autos",
   date: "2026-12-12",
   sourcesCheckedOn: "13 décembre 2026",
-  cover: {
-    src: "/images/blog/documents-enlevement-epave.webp",
-    alt: "Documents administratifs, stylo et clé de voiture posés sur une table en bois",
-    caption: "Carte grise, cession et pièce d'identité : le dossier à préparer (image d'illustration).",
-    width: 1448,
-    height: 814,
-  },
   keyPoints: {
     title: "La liste en bref",
     items: [

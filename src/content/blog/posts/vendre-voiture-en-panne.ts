@@ -14,13 +14,6 @@ export const vendreVoitureEnPanne: Post = {
   category: "Rachat",
   author: "NJ Autos",
   date: "2026-12-11",
-  cover: {
-    src: "/images/blog/vendre-voiture-en-panne.webp",
-    alt: "Avant d'une voiture grise accidentée, pare-chocs et aile enfoncés",
-    caption: "Une voiture accidentée garde souvent une valeur de rachat (image d'illustration).",
-    width: 1672,
-    height: 940,
-  },
   keyPoints: {
     title: "Pour décider vite",
     items: [
