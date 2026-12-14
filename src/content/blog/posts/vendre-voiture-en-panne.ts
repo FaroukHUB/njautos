@@ -11,6 +11,13 @@ export const vendreVoitureEnPanne: Post = {
     "Le coût de la réparation, la valeur du véhicule et son état décident de la bonne option. Voici comment trancher, et ce qu'il faut fournir pour une offre de rachat.",
   lead:
     "Un moteur cassé, une boîte qui lâche, un accident : quand une voiture tombe en panne, trois options s'offrent à vous. La réparer, la vendre en l'état, ou la faire enlever comme épave. Le bon choix dépend surtout de deux chiffres : ce que coûte la réparation, et ce que vaut la voiture.",
+  cover: {
+    src: "/images/blog/vendre-voiture-en-panne.webp",
+    alt: "Monospace bleu en panne, capot ouvert, garé devant un pavillon de banlieue",
+    caption: "Une voiture en panne devant un pavillon : réparer, vendre ou faire enlever ? (image d'illustration).",
+    width: 1344,
+    height: 752,
+  },
   category: "Rachat",
   author: "NJ Autos",
   date: "2026-12-11",

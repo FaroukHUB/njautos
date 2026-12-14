@@ -11,6 +11,13 @@ export const enlevementEpaveGratuitIdf: Post = {
     "Véhicule complet, accès possible, documents prêts : les trois conditions d'un enlèvement vraiment gratuit, et le déroulement concret d'une intervention en région parisienne.",
   lead:
     "Une voiture qui ne roule plus prend de la place, coûte une assurance et finit parfois par attirer l'attention de la fourrière. En Île-de-France, la faire enlever gratuitement est possible dans la plupart des cas. Voici comment ça marche, ce qu'il faut préparer et les cas où la gratuité ne s'applique pas.",
+  cover: {
+    src: "/images/blog/enlevement-epave-gratuit-ile-de-france.webp",
+    alt: "Vieille citadine grise, pneu crevé, immobilisée sur le parking d'une résidence de banlieue",
+    caption: "Un véhicule complet laissé sur un parking de résidence : un cas d'enlèvement gratuit (image d'illustration).",
+    width: 1344,
+    height: 752,
+  },
   category: "Enlèvement d'épave",
   author: "NJ Autos",
   date: "2026-12-13",

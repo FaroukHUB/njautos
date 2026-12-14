@@ -11,6 +11,13 @@ export const documentsEnlevementEpave: Post = {
     "Trois documents suffisent dans la plupart des cas. Voici lesquels, comment les remplir, et les solutions si la carte grise est perdue, volée ou au nom d'une autre personne.",
   lead:
     "Le jour de l'enlèvement, ce sont les papiers qui font perdre du temps, rarement la voiture. Préparer les bons documents à l'avance permet un enlèvement rapide et une destruction en règle. Voici la liste, d'après Service-Public.fr.",
+  cover: {
+    src: "/images/blog/documents-enlevement-epave.webp",
+    alt: "Carte grise, formulaire de cession, stylo et clé de voiture posés sur une table",
+    caption: "Carte grise, certificat de cession et clé : le dossier à préparer avant l'enlèvement (image d'illustration).",
+    width: 1344,
+    height: 752,
+  },
   category: "Démarches",
   author: "NJ Autos",
   date: "2026-12-12",
