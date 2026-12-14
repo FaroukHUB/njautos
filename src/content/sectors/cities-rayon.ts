@@ -44,15 +44,15 @@ export const citiesRayon: Sector[] = [
         title: "Ce qu'on rencontre à Dreux",
         items: [
           {
-            title: "Panne sur la N12",
-            text: "Mettez-vous en sécurité et appelez.",
+            title: "Arrêt sur la N12 près de Dreux",
+            text: "Voie rapide : sécurité d'abord, puis indiquez l'échangeur le plus proche pour qu'on vous localise.",
           },
           {
-            title: "Épave en parking de résidence",
-            text: "Enlèvement gratuit si elle est complète.",
+            title: "Épave aux Chamards",
+            text: "Gratuit si complète ; préparez la carte grise barrée et votre pièce d'identité.",
           },
           {
-            title: "Voiture dans un village",
+            title: "Voiture dans un village du Drouais",
             text: "Décrivez le chemin et l'emplacement.",
           },
         ],
@@ -98,16 +98,16 @@ export const citiesRayon: Sector[] = [
         title: "Trois cas fréquents à Chartres",
         items: [
           {
-            title: "Vieille voiture dans une ferme",
-            text: "Enlèvement gratuit si elle est complète.",
+            title: "Vieille citadine sous un hangar beauceron",
+            text: "Même ancienne, si elle est complète, on l'enlève gratuitement.",
           },
           {
-            title: "Panne sur la N154 ou l'A11",
-            text: "Mettez-vous en sécurité et appelez.",
+            title: "Voiture arrêtée sur la rocade de Chartres",
+            text: "Placez le triangle si c'est sans danger et donnez le nom de la sortie ou de la zone commerciale voisine.",
           },
           {
-            title: "Voiture dans le centre ancien",
-            text: "On choisit un horaire calme pour charger.",
+            title: "Voiture garée dans la basse ville",
+            text: "Rues en pente et étroites près de l'Eure : précisez le stationnement.",
           },
         ],
       },
@@ -154,12 +154,12 @@ export const citiesRayon: Sector[] = [
             text: "Dépannage sur place si possible, sinon remorquage.",
           },
           {
-            title: "Épave en résidence",
-            text: "Enlèvement gratuit si elle est complète.",
+            title: "Épave à Saint-Jean",
+            text: "On vient avec le plateau ; le centre VHU délivre ensuite le certificat de destruction.",
           },
           {
-            title: "Voiture dans une cour de ferme",
-            text: "Décrivez le chemin d'accès.",
+            title: "Voiture dans une ferme du Beauvaisis",
+            text: "Chemin, portail, place pour tourner : une photo nous fait gagner du temps.",
           },
         ],
       },
@@ -175,7 +175,7 @@ export const citiesRayon: Sector[] = [
       "Creil, au cœur du bassin industriel du sud de l'Oise, est à environ 50 km des Mureaux. NJ Autos y intervient pour l'enlèvement d'épave gratuit, le dépannage et le remorquage.",
     access: [
       "Indiquez le quartier (centre, Rouher, Hauts de Creil…) ou la commune voisine.",
-      "Zone industrielle : donnez le nom de l'entreprise et l'entrée.",
+      "Zone industrielle à Creil : donnez le nom de l'entreprise et l'entrée.",
       "Panne sur la N16 : mettez-vous en sécurité avant d'appeler.",
     ],
     faq: [
@@ -203,16 +203,16 @@ export const citiesRayon: Sector[] = [
         title: "Trois cas fréquents à Creil",
         items: [
           {
-            title: "Utilitaire hors d'usage",
-            text: "Enlèvement ou rachat selon l'état.",
+            title: "Utilitaire d'entrepôt en fin de vie",
+            text: "Pour une flotte, on enlève plusieurs véhicules dans la même journée.",
           },
           {
-            title: "Épave en résidence",
-            text: "Carte grise et pièce d'identité suffisent.",
+            title: "Voiture abandonnée aux Hauts de Creil",
+            text: "Avec votre accord et la carte grise, enlèvement gratuit si elle est complète.",
           },
           {
-            title: "Panne sur un pont",
-            text: "Mettez-vous en sécurité et appelez.",
+            title: "Panne sur un pont de l'Oise",
+            text: "Pas de bande d'arrêt : feux de détresse, sortez côté trottoir, puis appelez pour un dégagement rapide.",
           },
         ],
       },
@@ -255,12 +255,12 @@ export const citiesRayon: Sector[] = [
         title: "Ce qu'on rencontre à Compiègne",
         items: [
           {
-            title: "Panne en forêt",
+            title: "Panne en forêt de Compiègne",
             text: "Nom de la route et carrefour le plus proche.",
           },
           {
-            title: "Épave en résidence",
-            text: "Enlèvement gratuit si elle est complète.",
+            title: "Voiture immobilisée à Royallieu",
+            text: "Accès par la rue ou le parking : précisez-le pour éviter un aller-retour.",
           },
           {
             title: "Remorquage vers Paris",
@@ -281,7 +281,7 @@ export const citiesRayon: Sector[] = [
     access: [
       "Indiquez le quartier (centre, Saint-Leu, Étouvie, Amiens-Nord, Henriville…).",
       "Rue étroite du centre : signalez-le.",
-      "Proposez plusieurs dates.",
+      "Donnez deux ou trois dates possibles : le passage à Amiens se cale sur une tournée.",
     ],
     faq: [
       {
@@ -307,16 +307,16 @@ export const citiesRayon: Sector[] = [
         title: "Trois cas fréquents à Amiens",
         items: [
           {
-            title: "Voiture d'étudiant à faire partir",
-            text: "Carte grise et pièce d'identité du propriétaire.",
+            title: "Voiture d'étudiant près du campus",
+            text: "Le titulaire de la carte grise doit signer, même à distance.",
           },
           {
-            title: "Épave en résidence",
-            text: "Enlèvement gratuit sur rendez-vous.",
+            title: "Voiture oubliée à Étouvie",
+            text: "On convient d'une date de tournée ; préparez la carte grise et le certificat de non-gage.",
           },
           {
-            title: "Voiture accidentée à vendre",
-            text: "Étude de rachat sur photos.",
+            title: "Sinistre gardé après l'expertise",
+            text: "Vous avez gardé la voiture après l'assurance ? Décrivez les dégâts pour une offre.",
           },
         ],
       },
@@ -333,7 +333,7 @@ export const citiesRayon: Sector[] = [
     access: [
       "Indiquez le quartier (centre, Europe, Faubourg d'Isle, Neuville…).",
       "Précisez si le véhicule est dans la rue, une cour ou un parking.",
-      "Proposez plusieurs dates : les déplacements sont regroupés.",
+      "Les trajets vers Saint-Quentin sont groupés : proposez plusieurs dates.",
     ],
     faq: [
       {
@@ -359,16 +359,16 @@ export const citiesRayon: Sector[] = [
         title: "Ce qu'on rencontre à Saint-Quentin",
         items: [
           {
-            title: "Épave dans une cour",
+            title: "Épave dans une cour du Faubourg d'Isle",
             text: "Décrivez l'accès et l'état des roues.",
           },
           {
-            title: "Voiture accidentée",
-            text: "Étude de rachat sur photos.",
+            title: "Choc avant, moteur intact",
+            text: "Si le moteur tourne encore, la voiture garde souvent une valeur : demandez une étude.",
           },
           {
-            title: "Véhicule à rapatrier",
-            text: "Remorquage longue distance.",
+            title: "Voiture achetée à Saint-Quentin",
+            text: "Achat d'occasion qui ne roule pas ? On la transporte jusqu'à votre garage.",
           },
         ],
       },
@@ -385,7 +385,7 @@ export const citiesRayon: Sector[] = [
     access: [
       "Précisez si le véhicule est au nord de la Loire ou à La Source.",
       "Indiquez le quartier et le type de stationnement.",
-      "Proposez plusieurs dates.",
+      "Plus vos disponibilités sont larges, plus vite on peut venir à Orléans.",
     ],
     faq: [
       {
@@ -411,16 +411,16 @@ export const citiesRayon: Sector[] = [
         title: "Trois cas fréquents à Orléans",
         items: [
           {
-            title: "Épave en résidence",
-            text: "Enlèvement gratuit sur rendez-vous.",
+            title: "Épave au pied d'un immeuble de l'Argonne",
+            text: "Indiquez la résidence et la place : passage groupé avec d'autres demandes du Loiret.",
           },
           {
-            title: "Voiture d'étudiant à La Source",
-            text: "Carte grise et pièce d'identité du propriétaire.",
+            title: "Voiture laissée à La Source",
+            text: "Si le propriétaire est reparti, il signe la cession à distance.",
           },
           {
-            title: "Véhicule à rapatrier",
-            text: "Remorquage longue distance.",
+            title: "Retour d'une voiture en panne vers l'Île-de-France",
+            text: "Départ d'Orléans, arrivée où vous voulez : prix annoncé avant de réserver.",
           },
         ],
       },
@@ -436,8 +436,8 @@ export const citiesRayon: Sector[] = [
       "Blois, préfecture du Loir-et-Cher, est à environ 160 km des Mureaux. NJ Autos y intervient sur rendez-vous pour l'enlèvement gratuit des épaves, le remorquage et le rachat de véhicules.",
     access: [
       "Indiquez le quartier (centre, Vienne, Quinière, Coty…).",
-      "Rue en pente du centre : signalez-le.",
-      "Proposez plusieurs dates.",
+      "Rue en pente du centre à Blois : signalez-le.",
+      "Indiquez les jours où vous êtes libre : on regroupe les demandes autour de Blois.",
     ],
     faq: [
       {
@@ -464,16 +464,16 @@ export const citiesRayon: Sector[] = [
         title: "Ce qu'on rencontre à Blois",
         items: [
           {
-            title: "Voiture dans une rue en pente",
-            text: "Précisez le frein et l'état des roues.",
+            title: "Voiture garée dans une rue qui descend vers la Loire",
+            text: "Frein à main, roues, largeur de rue : ces trois infos suffisent.",
           },
           {
-            title: "Épave en résidence",
-            text: "Enlèvement gratuit sur rendez-vous.",
+            title: "Voiture immobilisée quartier Quinière",
+            text: "Décrivez la place de parking ; la date est fixée selon la tournée Loir-et-Cher.",
           },
           {
-            title: "Voiture à vendre",
-            text: "Étude de rachat sur photos.",
+            title: "Seconde voiture devenue inutile",
+            text: "Elle roule mais ne sert plus : estimation sur photos, sans annonce à publier.",
           },
         ],
       },
@@ -491,7 +491,7 @@ export const citiesRayon: Sector[] = [
     access: [
       "Indiquez le quartier (centre, Sablons, Bellevue, Ronceray…).",
       "Cité Plantagenêt : signalez les rues pavées et étroites.",
-      "Proposez plusieurs dates.",
+      "Une fenêtre de quelques jours suffit pour organiser le déplacement jusqu'à Le Mans.",
     ],
     faq: [
       {
@@ -518,16 +518,16 @@ export const citiesRayon: Sector[] = [
         title: "Trois cas fréquents au Mans",
         items: [
           {
-            title: "Épave en parking de résidence",
-            text: "Enlèvement gratuit sur rendez-vous.",
+            title: "Épave dans une résidence des Sablons",
+            text: "Dites si le parking est fermé : on cale le passage sur la tournée sarthoise.",
           },
           {
-            title: "Voiture accidentée",
-            text: "Étude de rachat sur photos.",
+            title: "Accrochage sur la rocade mancelle",
+            text: "Carrosserie touchée, mécanique saine : une offre est souvent possible.",
           },
           {
-            title: "Rapatriement",
-            text: "Remorquage longue distance.",
+            title: "Panne loin de chez vous",
+            text: "Voiture restée au Mans après un trajet : on la ramène sur plateau.",
           },
         ],
       },
@@ -544,7 +544,7 @@ export const citiesRayon: Sector[] = [
     access: [
       "Indiquez le quartier (centre, Saint-Michel, Baudimont, Méaulens…).",
       "Centre historique : signalez les rues pavées et piétonnes.",
-      "Proposez plusieurs dates.",
+      "Donnez deux ou trois dates possibles : le passage à Arras se cale sur une tournée.",
     ],
     faq: [
       {
@@ -570,16 +570,16 @@ export const citiesRayon: Sector[] = [
         title: "Ce qu'on rencontre à Arras",
         items: [
           {
-            title: "Voiture dans le centre pavé",
-            text: "Indiquez le point d'accès pour un camion.",
+            title: "Voiture près des places pavées",
+            text: "Pavés et zones piétonnes : on repère ensemble l'endroit où le plateau peut s'arrêter.",
           },
           {
-            title: "Épave dans une cour",
-            text: "Enlèvement gratuit sur rendez-vous.",
+            title: "Vieille voiture dans une cour d'Arras",
+            text: "Largeur du porche et état des roues décident du chargement : une photo suffit.",
           },
           {
-            title: "Voiture à vendre",
-            text: "Étude de rachat sur photos.",
+            title: "Contrôle technique refusé",
+            text: "Réparations trop chères avant la contre-visite ? Proposez-nous la voiture.",
           },
         ],
       },
@@ -596,7 +596,7 @@ export const citiesRayon: Sector[] = [
     access: [
       "Indiquez le quartier (Vieux-Lille, Wazemmes, Fives, Moulins, Lomme, Hellemmes…).",
       "Rue de maisons de ville : précisez où le camion peut s'arrêter.",
-      "Proposez plusieurs dates : les déplacements sont regroupés.",
+      "Pour Lille, laissez-nous une fenêtre de quelques jours : on optimise la tournée.",
     ],
     faq: [
       {
@@ -626,12 +626,12 @@ export const citiesRayon: Sector[] = [
             text: "Indiquez où le camion peut s'arrêter.",
           },
           {
-            title: "Épave en résidence",
-            text: "Enlèvement gratuit sur rendez-vous.",
+            title: "Voiture abandonnée à Fives ou Moulins",
+            text: "Comme on vient de loin, groupez si possible avec un voisin : deux enlèvements, un seul déplacement.",
           },
           {
-            title: "Voiture à rapatrier en Île-de-France",
-            text: "Remorquage longue distance.",
+            title: "Déménagement Lille-Paris",
+            text: "Voiture qui ne peut pas rouler : transportée sur plateau le jour de votre choix.",
           },
         ],
       },
@@ -647,8 +647,8 @@ export const citiesRayon: Sector[] = [
       "Reims, plus grande ville de la Marne, est à environ 160 km des Mureaux par l'A4. NJ Autos y intervient sur rendez-vous pour l'enlèvement gratuit des épaves, le remorquage et le rachat de véhicules.",
     access: [
       "Indiquez le quartier (centre, Croix-Rouge, Orgeval, Europe, Châtillons…).",
-      "Parking de résidence : précisez qui peut ouvrir.",
-      "Proposez plusieurs dates.",
+      "Parking de résidence à Reims : précisez qui peut ouvrir.",
+      "Plus vos disponibilités sont larges, plus vite on peut venir à Reims.",
     ],
     faq: [
       {
@@ -675,16 +675,16 @@ export const citiesRayon: Sector[] = [
         title: "Ce qu'on rencontre à Reims",
         items: [
           {
-            title: "Épave en résidence",
-            text: "Enlèvement gratuit sur rendez-vous.",
+            title: "Épave à Croix-Rouge",
+            text: "Précisez la résidence et la date qui vous arrange : passage lors d'une tournée en Champagne.",
           },
           {
             title: "Véhicule de société en fin de vie",
             text: "Enlèvement ou rachat.",
           },
           {
-            title: "Voiture à rapatrier",
-            text: "Remorquage longue distance.",
+            title: "Véhicule d'un parent à récupérer",
+            text: "Succession ou maison de retraite : on transporte la voiture vers la famille.",
           },
         ],
       },
@@ -701,7 +701,7 @@ export const citiesRayon: Sector[] = [
     access: [
       "Indiquez le quartier (centre, Chartreux, Point-du-Jour, Jules-Guesde…).",
       "Centre ancien : signalez les rues étroites ou piétonnes.",
-      "Proposez plusieurs dates.",
+      "Indiquez les jours où vous êtes libre : on regroupe les demandes autour de Troyes.",
     ],
     faq: [
       {
@@ -731,12 +731,12 @@ export const citiesRayon: Sector[] = [
             text: "Indiquez le point d'accès le plus proche.",
           },
           {
-            title: "Épave en résidence",
-            text: "Enlèvement gratuit sur rendez-vous.",
+            title: "Voiture qui ne roule plus aux Chartreux",
+            text: "On fixe une date ensemble ; le jour J, il suffit de remettre clés et documents.",
           },
           {
-            title: "Voiture à vendre",
-            text: "Étude de rachat sur photos.",
+            title: "Boîte de vitesses à refaire",
+            text: "Devis trop élevé : on étudie le rachat en l'état à partir de la panne décrite.",
           },
         ],
       },
@@ -752,8 +752,8 @@ export const citiesRayon: Sector[] = [
       "Auxerre, préfecture de l'Yonne, est à environ 180 km des Mureaux par l'A6. NJ Autos y intervient sur rendez-vous pour l'enlèvement gratuit des épaves, le remorquage et le rachat de véhicules.",
     access: [
       "Indiquez le quartier (centre, Rive Droite, Sainte-Geneviève, Saint-Siméon…).",
-      "Rue en pente du centre : signalez-le.",
-      "Proposez plusieurs dates.",
+      "Rue en pente du centre à Auxerre : signalez-le.",
+      "Une fenêtre de quelques jours suffit pour organiser le déplacement jusqu'à Auxerre.",
     ],
     faq: [
       {
@@ -780,16 +780,16 @@ export const citiesRayon: Sector[] = [
         title: "Ce qu'on rencontre à Auxerre",
         items: [
           {
-            title: "Voiture en pente",
-            text: "Précisez le frein et l'état des roues.",
+            title: "Voiture sur les hauteurs d'Auxerre",
+            text: "Signalez une forte pente : le plateau se positionne en conséquence.",
           },
           {
             title: "Épave dans un village",
             text: "Décrivez l'accès.",
           },
           {
-            title: "Rapatriement",
-            text: "Remorquage longue distance.",
+            title: "Voiture de collection à transporter",
+            text: "Chargement doux sur plateau pour un véhicule ancien ou bas de caisse.",
           },
         ],
       },
@@ -832,16 +832,16 @@ export const citiesRayon: Sector[] = [
         title: "Trois cas fréquents à Charleville",
         items: [
           {
-            title: "Voiture garée en pente",
+            title: "Voiture garée sur un coteau de la Meuse",
             text: "Précisez le frein et les roues.",
           },
           {
-            title: "Épave en résidence",
-            text: "Enlèvement gratuit sur rendez-vous.",
+            title: "Épave côté Mézières",
+            text: "Signalez une rue en pente : le chargement se prépare différemment sur ce relief.",
           },
           {
-            title: "Voiture à vendre",
-            text: "Étude de rachat sur photos.",
+            title: "Diesel en fin de course",
+            text: "Kilométrage élevé, injecteurs fatigués : décrivez-la, on vous répond.",
           },
         ],
       },
@@ -858,7 +858,7 @@ export const citiesRayon: Sector[] = [
     access: [
       "Indiquez le quartier (centre, Saint-Nicolas, Hilard, Pommeraies…).",
       "Centre ancien en pente : signalez-le.",
-      "Proposez plusieurs dates.",
+      "Donnez deux ou trois dates possibles : le passage à Laval se cale sur une tournée.",
     ],
     faq: [
       {
@@ -884,16 +884,16 @@ export const citiesRayon: Sector[] = [
         title: "Ce qu'on rencontre à Laval",
         items: [
           {
-            title: "Épave en résidence",
-            text: "Enlèvement gratuit sur rendez-vous.",
+            title: "Voiture à faire partir à Saint-Nicolas",
+            text: "Gratuit si elle est complète ; date calée avec la tournée Sarthe-Mayenne.",
           },
           {
-            title: "Voiture dans une ferme",
-            text: "Décrivez le chemin d'accès.",
+            title: "Voiture dans une ferme mayennaise",
+            text: "Indiquez si le chemin est carrossable toute l'année.",
           },
           {
-            title: "Rapatriement",
-            text: "Remorquage longue distance.",
+            title: "Utilitaire à ramener à l'atelier",
+            text: "Transport longue distance vers votre garage habituel, sur rendez-vous.",
           },
         ],
       },
@@ -910,7 +910,7 @@ export const citiesRayon: Sector[] = [
     access: [
       "Indiquez le quartier (centre, Vieux-Tours, Tours-Nord, Sanitas, Deux-Lions…).",
       "Vieux-Tours : signalez les rues pavées et piétonnes.",
-      "Proposez plusieurs dates.",
+      "Plus vos disponibilités sont larges, plus vite on peut venir à Tours.",
     ],
     faq: [
       {
@@ -936,16 +936,16 @@ export const citiesRayon: Sector[] = [
         title: "Trois cas fréquents à Tours",
         items: [
           {
-            title: "Voiture dans le Vieux-Tours",
-            text: "Indiquez le point d'accès pour un camion.",
+            title: "Voiture garée dans le Vieux-Tours",
+            text: "Rues étroites autour de la place Plumereau : on choisit un créneau tôt le matin.",
           },
           {
-            title: "Épave en résidence",
-            text: "Enlèvement gratuit sur rendez-vous.",
+            title: "Épave aux Deux-Lions",
+            text: "Parking de résidence : prévenez le gardien pour l'accès le jour de la tournée.",
           },
           {
-            title: "Voiture accidentée",
-            text: "Étude de rachat sur photos.",
+            title: "Voiture grêlée ou inondée",
+            text: "Dégâts de carrosserie ou d'eau : photos à l'appui, offre après étude.",
           },
         ],
       },
@@ -962,7 +962,7 @@ export const citiesRayon: Sector[] = [
     access: [
       "Indiquez le quartier (centre, Aéroport, Chancellerie, Gibjoncs…).",
       "Centre médiéval : signalez les rues étroites.",
-      "Proposez plusieurs dates.",
+      "Indiquez les jours où vous êtes libre : on regroupe les demandes autour de Bourges.",
     ],
     faq: [
       {
@@ -988,16 +988,16 @@ export const citiesRayon: Sector[] = [
         title: "Ce qu'on rencontre à Bourges",
         items: [
           {
-            title: "Épave en résidence",
-            text: "Enlèvement gratuit sur rendez-vous.",
+            title: "Voiture immobilisée aux Gibjoncs",
+            text: "Indiquez le bâtiment ; enlèvement groupé avec le Loiret et le Loir-et-Cher.",
           },
           {
-            title: "Voiture dans le centre médiéval",
-            text: "Indiquez le point d'accès pour un camion.",
+            title: "Voiture près de la cathédrale",
+            text: "Ruelles médiévales : indiquez la rue carrossable la plus proche.",
           },
           {
-            title: "Rapatriement",
-            text: "Remorquage longue distance.",
+            title: "Voiture achetée dans le Berry",
+            text: "Elle ne roule pas encore ? Transport sur plateau jusqu'à chez vous.",
           },
         ],
       },

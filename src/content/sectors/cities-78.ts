@@ -258,7 +258,7 @@ export const cities78: Sector[] = [
         title: "Trois situations typiques à Saint-Germain",
         items: [
           {
-            title: "Panne en forêt",
+            title: "Panne en forêt de Saint-Germain",
             text: "Feux de détresse, gilet, et un repère précis : le dépannage est organisé en priorité.",
           },
           {
@@ -318,8 +318,8 @@ export const cities78: Sector[] = [
             text: "Précisez la largeur du portail et si les roues tournent.",
           },
           {
-            title: "Panne sur le pont ou en entrée de ville",
-            text: "Mettez-vous en sécurité et appelez : le véhicule est dégagé en priorité.",
+            title: "Panne sur le pont de Maisons-Laffitte",
+            text: "Pas de place pour s'arrêter : feux de détresse et appel immédiat.",
           },
         ],
       },
@@ -420,8 +420,8 @@ export const cities78: Sector[] = [
             text: "Le véhicule est dégagé en priorité, puis emmené au garage, chez vous ou à la destruction.",
           },
           {
-            title: "Épave sur un parking de résidence",
-            text: "Si vous en êtes propriétaire, l'enlèvement est gratuit pour un véhicule complet.",
+            title: "Épave aux Merisiers",
+            text: "Carte grise et pièce d'identité : enlèvement gratuit si la voiture est complète.",
           },
           {
             title: "Véhicule d'entreprise hors d'usage",
@@ -460,7 +460,7 @@ export const cities78: Sector[] = [
       guide: {
         title: "Zones commerciales et quartiers résidentiels",
         paragraphs: [
-          "À Plaisir, une bonne partie des demandes de dépannage viennent des parkings des zones commerciales : batterie à plat après les courses, pneu crevé, voiture qui refuse de redémarrer. Ces parkings sont faciles d'accès pour la dépanneuse, mais il faut savoir précisément où chercher.",
+          "Une bonne partie des demandes de dépannage viennent des parkings des zones commerciales à Plaisir : batterie à plat après les courses, pneu crevé, voiture qui refuse de redémarrer. Ces parkings sont faciles d'accès pour la dépanneuse, mais il faut savoir précisément où chercher.",
           "Dans les quartiers résidentiels, les situations sont plus classiques : voiture immobilisée depuis longtemps sur un parking, ou dans le garage d'une maison.",
         ],
       },
@@ -492,9 +492,9 @@ export const cities78: Sector[] = [
     lead:
       "Houilles est une ville surtout pavillonnaire, avec des rues étroites et peu de place pour stationner. NJ Autos y intervient 24h/24 pour l'enlèvement d'épave, le dépannage et le remorquage.",
     access: [
-      "Précisez si le véhicule est dans un garage, une allée ou la rue.",
+      "À Houilles, précisez si le véhicule est dans un garage, une allée ou la rue.",
       "Rue étroite : indiquez où le camion peut s'arrêter sans bloquer la circulation.",
-      "Résidence : signalez qui peut ouvrir l'accès.",
+      "Résidence à Houilles : signalez qui peut ouvrir l'accès.",
     ],
     faq: [
       {
@@ -599,7 +599,7 @@ export const cities78: Sector[] = [
       "Rambouillet, sous-préfecture du sud des Yvelines, est entourée d'une grande forêt et de villages. NJ Autos y intervient pour l'enlèvement d'épave, le dépannage et le remorquage, en ville comme dans les communes alentour.",
     access: [
       "Village ou hameau : donnez le nom du lieu-dit et un point de repère.",
-      "Propriété rurale : décrivez le chemin et l'emplacement du véhicule.",
+      "Propriété rurale à Rambouillet : décrivez le chemin et l'emplacement du véhicule.",
       "Panne sur la N10 ou en forêt : mettez-vous en sécurité et donnez un repère précis.",
     ],
     faq: [
@@ -631,7 +631,7 @@ export const cities78: Sector[] = [
             text: "Précisez la distance entre le véhicule et le chemin, et l'état du sol.",
           },
           {
-            title: "Panne en forêt",
+            title: "Panne en forêt de Rambouillet",
             text: "Donnez le nom de la route et le carrefour le plus proche.",
           },
           {

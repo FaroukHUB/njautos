@@ -47,6 +47,7 @@ export async function generateMetadata({ params }: PageProps<"/zones-interventio
     description: sector.seo.description,
     absoluteTitle: false,
     draft: !isSectorPublished(sector.status),
+    holdIndex: sector.holdIndex,
   });
 }
 

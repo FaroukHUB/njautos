@@ -103,6 +103,16 @@ function nightFaq(name: string, locative: string, k: number): FaqItem {
   return items[k % 3];
 }
 
+/**
+ * Villes à plus de 100 km des Mureaux : en ligne, mais en noindex et hors sitemap
+ * tant que leur contenu local n'est pas enrichi (décision du 14/12/2026, après la
+ * Spam Update Google des 8-9 décembre). Retirer une ville de cette liste l'ouvre à Google.
+ */
+export const HOLD_INDEX = new Set([
+  "troyes", "caen", "bourges", "tours", "blois", "orleans", "saint-lo", "reims", "laval",
+  "lille", "alencon", "arras", "le-mans", "le-havre", "amiens", "auxerre", "saint-quentin", "charleville-mezieres",
+]);
+
 let cityIndex = 0;
 
 export function city(i: CityInput): Sector {
@@ -157,5 +167,6 @@ export function city(i: CityInput): Sector {
     featured: i.featured,
     local: i.local,
     km: g.km,
+    holdIndex: HOLD_INDEX.has(i.slug),
   };
 }

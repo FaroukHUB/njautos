@@ -84,7 +84,7 @@ export function sitemapEntries(env: EnvSource = process.env): SitemapEntry[] {
     .filter((p) => p.path !== pages.conseils.path || hasPublishedPosts())
     .map((p) => ({ url: abs(p.path) }));
 
-  const sectorPages = publishedSectors().map((s) => ({ url: abs(sectorPath(s)) }));
+  const sectorPages = publishedSectors().filter((s) => !s.holdIndex).map((s) => ({ url: abs(sectorPath(s)) }));
 
   const postPages = posts.filter(isPostPublished).map((p) => ({ url: abs(postPath(p)), lastModified: p.date }));
 

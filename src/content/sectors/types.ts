@@ -65,6 +65,8 @@ export interface Sector {
   depContent?: { title: string; paragraphs: string[]; roads?: string };
   /** Distance à vol d'oiseau depuis Les Mureaux (km). */
   km?: number;
+  /** Page en ligne mais en noindex, retirée du sitemap (contenu à enrichir). */
+  holdIndex?: boolean;
 }
 
 export interface CityLocal {

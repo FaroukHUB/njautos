@@ -44,11 +44,11 @@ export const citiesNormandie: Sector[] = [
         title: "Ce qu'on rencontre à Vernon",
         items: [
           {
-            title: "Voiture garée en pente",
+            title: "Voiture garée sur les hauteurs de Vernon",
             text: "Précisez si le frein tient et si les roues tournent.",
           },
           {
-            title: "Panne en sortie d'A13",
+            title: "Panne à la sortie Vernon de l'A13",
             text: "Une fois sorti de l'autoroute, le véhicule est remorqué où vous voulez.",
           },
           {
@@ -102,12 +102,12 @@ export const citiesNormandie: Sector[] = [
             text: "Carte grise et pièce d'identité : l'enlèvement est gratuit si elle est complète.",
           },
           {
-            title: "Voiture dans une cour de village",
-            text: "Décrivez le chemin et la place pour manœuvrer.",
+            title: "Voiture dans un village de l'Iton",
+            text: "Donnez le lieu-dit et la largeur du portail.",
           },
           {
-            title: "Panne sur la N13",
-            text: "Mettez-vous en sécurité et appelez.",
+            title: "Panne sur la rocade d'Évreux",
+            text: "Repérez la sortie (Navarre, Saint-Michel…) et mettez-vous à l'écart avant d'appeler.",
           },
         ],
       },
@@ -150,12 +150,12 @@ export const citiesNormandie: Sector[] = [
         title: "Ce qu'on rencontre autour de Louviers",
         items: [
           {
-            title: "Véhicule d'entreprise hors d'usage",
-            text: "Enlèvement groupé ou rachat selon l'état.",
+            title: "Véhicule d'entreprise à Val-de-Reuil",
+            text: "Rachat ou enlèvement selon son état, même pour un véhicule sans carte grise à jour : on vous dit quoi préparer.",
           },
           {
-            title: "Voiture dans une rue étroite",
-            text: "On choisit un horaire calme pour charger.",
+            title: "Voiture dans une ruelle du centre",
+            text: "On se gare au plus près et on choisit un horaire sans livraisons.",
           },
           {
             title: "Panne près de l'A13",
@@ -212,8 +212,8 @@ export const citiesNormandie: Sector[] = [
             text: "Décrivez les dégâts, joignez des photos : offre après étude.",
           },
           {
-            title: "Rapatriement vers l'Île-de-France",
-            text: "Remorquage longue distance sur rendez-vous.",
+            title: "Voiture à ramener de Rouen",
+            text: "Panne après un week-end en Normandie : transport sur plateau jusqu'à chez vous.",
           },
         ],
       },
@@ -231,7 +231,7 @@ export const citiesNormandie: Sector[] = [
     access: [
       "Indiquez le quartier (centre reconstruit, Sanvic, Mont-Gaillard, Caucriauville…) : ville basse ou ville haute.",
       "Zone portuaire : donnez le nom de l'entreprise et l'entrée camion.",
-      "Proposez plusieurs dates : les déplacements sont regroupés.",
+      "Les trajets vers Le Havre sont groupés : proposez plusieurs dates.",
     ],
     faq: [
       {
@@ -257,7 +257,7 @@ export const citiesNormandie: Sector[] = [
         title: "Ce qu'on rencontre au Havre",
         items: [
           {
-            title: "Épave en parking de résidence",
+            title: "Épave à Caucriauville",
             text: "Enlèvement gratuit si elle est complète, sur rendez-vous.",
           },
           {
@@ -265,8 +265,8 @@ export const citiesNormandie: Sector[] = [
             text: "Enlèvement groupé ou rachat.",
           },
           {
-            title: "Voiture à rapatrier en région parisienne",
-            text: "Remorquage longue distance.",
+            title: "Voiture à ramener vers Paris",
+            text: "Transport sur plateau du Havre à l'Île-de-France, roues sanglées, date convenue.",
           },
         ],
       },
@@ -282,7 +282,7 @@ export const citiesNormandie: Sector[] = [
       "Caen, préfecture du Calvados, est à environ 170 km des Mureaux par l'A13. NJ Autos y intervient sur rendez-vous pour l'enlèvement gratuit des épaves, le remorquage longue distance et le rachat de véhicules.",
     access: [
       "Indiquez le quartier (centre, Grâce-de-Dieu, Chemin Vert, Folie-Couvrechef…) ou la commune de l'agglomération.",
-      "Parking de résidence : précisez qui peut ouvrir.",
+      "Parking de résidence à Caen : précisez qui peut ouvrir.",
       "Proposez plusieurs créneaux : les déplacements sont regroupés.",
     ],
     faq: [
@@ -313,12 +313,12 @@ export const citiesNormandie: Sector[] = [
             text: "Carte grise et pièce d'identité du propriétaire sont nécessaires.",
           },
           {
-            title: "Épave en résidence",
-            text: "Enlèvement gratuit si elle est complète.",
+            title: "Voiture abandonnée à la Grâce-de-Dieu",
+            text: "Le propriétaire doit fournir la carte grise ; date fixée sur la tournée normande.",
           },
           {
-            title: "Véhicule à rapatrier",
-            text: "Remorquage longue distance sur rendez-vous.",
+            title: "Voiture d'étudiant à ramener",
+            text: "Fin d'études à Caen : on rapatrie la voiture chez les parents.",
           },
         ],
       },
@@ -334,8 +334,8 @@ export const citiesNormandie: Sector[] = [
       "Alençon, préfecture de l'Orne, est à environ 150 km des Mureaux. NJ Autos y intervient sur rendez-vous pour l'enlèvement gratuit des épaves, le remorquage et le rachat de véhicules, en ville et dans les communes rurales alentour.",
     access: [
       "Indiquez le quartier ou la commune (Damigny, Saint-Germain-du-Corbéis, Condé-sur-Sarthe…).",
-      "Propriété rurale : décrivez le chemin et l'emplacement du véhicule.",
-      "Proposez plusieurs dates.",
+      "Propriété rurale à Alençon : décrivez le chemin et l'emplacement du véhicule.",
+      "Une fenêtre de quelques jours suffit pour organiser le déplacement jusqu'à Alençon.",
     ],
     faq: [
       {
@@ -365,8 +365,8 @@ export const citiesNormandie: Sector[] = [
             text: "Précisez si elle est sur ses roues et si on peut la tirer dehors.",
           },
           {
-            title: "Épave en ville",
-            text: "Enlèvement gratuit pour un véhicule complet.",
+            title: "Épave à Perseigne",
+            text: "Gratuit si complète ; passage groupé avec la Sarthe voisine.",
           },
           {
             title: "Remorquage vers un garage",
@@ -413,16 +413,16 @@ export const citiesNormandie: Sector[] = [
         title: "Trois cas fréquents autour de Saint-Lô",
         items: [
           {
-            title: "Voiture dans une ferme",
-            text: "Décrivez le chemin et la place pour manœuvrer.",
+            title: "Voiture au bout d'un chemin bordé de haies",
+            text: "Précisez la longueur du chemin et s'il est empierré ou en terre.",
           },
           {
             title: "Véhicule à rapatrier",
             text: "Remorquage longue distance vers l'Île-de-France ou ailleurs.",
           },
           {
-            title: "Voiture accidentée à vendre",
-            text: "Étude de rachat sur photos.",
+            title: "Voiture accidentée dans le bocage",
+            text: "Envoyez cinq photos (avant, arrière, côtés, compteur) : réponse sur dossier.",
           },
         ],
       },

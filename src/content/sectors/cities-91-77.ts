@@ -43,12 +43,12 @@ export const cities9177: Sector[] = [
             text: "Indiquez l'entrée du parking et la hauteur.",
           },
           {
-            title: "Panne sur la Francilienne",
-            text: "Mettez-vous à l'abri et appelez.",
+            title: "Bloqué sur la Francilienne",
+            text: "Sortez par la droite, derrière la glissière, et appelez avec le numéro de sortie.",
           },
           {
-            title: "Épave en résidence",
-            text: "Enlèvement gratuit pour un véhicule complet.",
+            title: "Épave aux Pyramides",
+            text: "Parking sous dalle ou en surface : précisez-le dans la demande.",
           },
         ],
       },
@@ -65,7 +65,7 @@ export const cities9177: Sector[] = [
     access: [
       "Indiquez le quartier (centre, Tarterêts, Montconseil, Essonnes…).",
       "Centre ancien : signalez les rues étroites ou en pente.",
-      "Zone industrielle : donnez le nom de l'entreprise et l'entrée.",
+      "Zone industrielle à Corbeil-Essonnes : donnez le nom de l'entreprise et l'entrée.",
     ],
     faq: [
       {
@@ -96,12 +96,12 @@ export const cities9177: Sector[] = [
             text: "On choisit le bon horaire pour charger.",
           },
           {
-            title: "Épave sur parking collectif",
-            text: "Carte grise et pièce d'identité suffisent.",
+            title: "Voiture oubliée sur un parking de Montconseil",
+            text: "Si elle est à vous, deux documents et une signature, et elle part.",
           },
           {
-            title: "Utilitaire d'entreprise",
-            text: "Enlèvement ou rachat selon l'état.",
+            title: "Camionnette d'artisan hors service",
+            text: "Rachat si elle garde une valeur, sinon enlèvement en épave.",
           },
         ],
       },
@@ -117,7 +117,7 @@ export const cities9177: Sector[] = [
       "Massy, dans le nord de l'Essonne, est un carrefour de transports : gare TGV, A10, A6 et N20 tout près. NJ Autos y intervient 24h/24 pour l'enlèvement d'épave, le dépannage et le remorquage.",
     access: [
       "Indiquez le quartier (Atlantis, Opéra, Grand Ensemble, Villaine, Vilgénis…).",
-      "Parking souterrain : précisez la hauteur et le niveau.",
+      "Parking souterrain à Massy : précisez la hauteur et le niveau.",
       "Panne sur l'A10 ou la N20 : mettez-vous en sécurité avant d'appeler.",
     ],
     faq: [
@@ -152,8 +152,8 @@ export const cities9177: Sector[] = [
             text: "Sur autoroute, les dépanneurs agréés interviennent ; ensuite, nous pouvons reprendre le véhicule.",
           },
           {
-            title: "Épave en résidence",
-            text: "Enlèvement gratuit si elle est complète.",
+            title: "Voiture ventouse à Villaine",
+            text: "La vôtre ? Enlèvement sans frais si moteur, pot et batterie sont en place.",
           },
         ],
       },
@@ -168,7 +168,7 @@ export const cities9177: Sector[] = [
     lead:
       "Savigny-sur-Orge est une ville surtout pavillonnaire, traversée par l'A6. NJ Autos y intervient 24h/24 pour l'enlèvement d'épave, le dépannage et le remorquage.",
     access: [
-      "Précisez si le véhicule est dans un garage, une allée ou la rue.",
+      "À Savigny-sur-Orge, précisez si le véhicule est dans un garage, une allée ou la rue.",
       "Rue en pente vers l'Orge : signalez-le.",
       "Panne sur l'A6 : mettez-vous en sécurité avant d'appeler.",
     ],
@@ -204,7 +204,7 @@ export const cities9177: Sector[] = [
             text: "Sur autoroute, utilisez les bornes d'appel ; ensuite, nous reprenons le véhicule.",
           },
           {
-            title: "Voiture qui ne sert plus",
+            title: "Voiture de retraité qu'on n'utilise plus",
             text: "Enlèvement gratuit en épave ou étude de rachat.",
           },
         ],
@@ -248,16 +248,16 @@ export const cities9177: Sector[] = [
         title: "Ce qu'on rencontre autour de Meaux",
         items: [
           {
-            title: "Voiture dans une cour de ferme",
-            text: "Décrivez le chemin et la place pour manœuvrer.",
+            title: "Voiture dans une cour de ferme briarde",
+            text: "Indiquez où le camion peut se garer et si le sol tient après la pluie.",
           },
           {
-            title: "Épave en résidence",
-            text: "Enlèvement gratuit si elle est complète.",
+            title: "Épave à Beauval",
+            text: "Parking de résidence : on charge sur place, puis direction un centre VHU agréé.",
           },
           {
-            title: "Panne sur la N3",
-            text: "Mettez-vous en sécurité et appelez.",
+            title: "Panne sur la N3 vers Paris",
+            text: "Garez-vous sur l'accotement, passez derrière la glissière, puis donnez-nous la sortie la plus proche (Meaux, Trilport…).",
           },
         ],
       },
@@ -325,8 +325,8 @@ export const cities9177: Sector[] = [
       "Chelles, à l'ouest de la Seine-et-Marne, est une grande ville résidentielle en bord de Marne. NJ Autos y intervient 24h/24 pour l'enlèvement d'épave, le dépannage et le remorquage.",
     access: [
       "Indiquez le quartier (centre, Grande Prairie, Coudreaux, Mont-Chalâts…).",
-      "Pavillon : précisez si le véhicule est dans un garage ou une allée.",
-      "Résidence : signalez qui peut ouvrir l'accès.",
+      "Pavillon à Chelles : précisez si le véhicule est dans un garage ou une allée.",
+      "Résidence à Chelles : signalez qui peut ouvrir l'accès.",
     ],
     faq: [
       {
@@ -356,12 +356,12 @@ export const cities9177: Sector[] = [
             text: "Précisez si les roues tournent.",
           },
           {
-            title: "Épave sur parking de résidence",
-            text: "Carte grise et pièce d'identité suffisent.",
+            title: "Épave à la Grande Prairie",
+            text: "Rendez-vous à l'heure qui vous arrange, même tôt le matin.",
           },
           {
-            title: "Panne en entrée de ville",
-            text: "Mettez-vous en sécurité et appelez.",
+            title: "Arrêt forcé sur l'avenue de la Marne",
+            text: "Feux de détresse allumés, restez sur le trottoir et précisez le carrefour : on vient dégager la voiture.",
           },
         ],
       },
@@ -377,7 +377,7 @@ export const cities9177: Sector[] = [
       "Pontault-Combault, en bordure de la Francilienne, mêle quartiers pavillonnaires et zones commerciales. NJ Autos y intervient 24h/24 pour l'enlèvement d'épave, le dépannage et le remorquage.",
     access: [
       "Zone commerciale : indiquez l'enseigne la plus proche.",
-      "Pavillon : précisez si le véhicule est dans un garage ou une allée.",
+      "Pavillon à Pontault-Combault : précisez si le véhicule est dans un garage ou une allée.",
       "Panne sur la Francilienne : mettez-vous en sécurité avant d'appeler.",
     ],
     faq: [
@@ -405,16 +405,16 @@ export const cities9177: Sector[] = [
         title: "Trois cas fréquents à Pontault",
         items: [
           {
-            title: "Batterie à plat sur un parking",
-            text: "Démarrage avec booster si possible.",
+            title: "Plus de batterie au retour des courses",
+            text: "Câbles ou booster sur place ; si ça ne repart pas, direction le garage.",
           },
           {
-            title: "Voiture qui dort dans un garage",
-            text: "Enlèvement gratuit si elle est complète.",
+            title: "Voiture au fond du garage depuis des années",
+            text: "Pneus à plat, batterie morte : pas grave, dites seulement si les roues tournent.",
           },
           {
-            title: "Panne sur la Francilienne",
-            text: "Mettez-vous à l'abri et appelez.",
+            title: "Arrêt sur la N104 près de Pontault",
+            text: "Restez hors du véhicule, côté talus, le temps que la dépanneuse arrive.",
           },
         ],
       },

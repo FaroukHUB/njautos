@@ -596,7 +596,7 @@ export const departmentSectors = [
     },
     access: [
       "Indiquez la commune déléguée ou le lieu-dit : beaucoup de communes de la Manche ont fusionné.",
-      "Décrivez le chemin et l'endroit où le camion peut se garer.",
+      "Expliquez par où arriver et où le camion peut stationner dans la Manche.",
       "Proposez plusieurs dates : les interventions sont organisées en tournée.",
     ],
     faq: [
@@ -605,7 +605,7 @@ export const departmentSectors = [
         a: "Non, la distance est trop grande pour un dépannage rapide. Nous intervenons sur rendez-vous pour l'enlèvement d'épave, le remorquage longue distance et le rachat.",
       },
       {
-        q: "L'enlèvement est-il gratuit malgré la distance ?",
+        q: "Est-ce gratuit même si c'est loin des Mureaux ?",
         a: "Pour un véhicule complet et accessible, oui. Si la situation est particulière (véhicule incomplet, accès difficile), les conditions vous sont annoncées avant le déplacement.",
       },
       {
@@ -763,7 +763,7 @@ export const departmentSectors = [
     access: [
       "Sologne : indiquez le chemin, les barrières éventuelles et l'emplacement du véhicule dans la propriété.",
       "Orléans : précisez le quartier et le type de stationnement.",
-      "Donnez plusieurs créneaux possibles.",
+      "Proposez plusieurs créneaux : la tournée dans le Loiret est planifiée à l'avance.",
     ],
     faq: [
       {
@@ -928,7 +928,7 @@ export const departmentSectors = [
     access: [
       "Indiquez la commune et le quartier, ou la cité pour les communes du bassin minier.",
       "Précisez si le véhicule est dans la rue, une cour ou un garage.",
-      "Proposez plusieurs dates.",
+      "Donnez plusieurs dates possibles : les déplacements dans dans le Pas-de-Calais sont groupés.",
     ],
     faq: [
       {
@@ -937,7 +937,7 @@ export const departmentSectors = [
       },
       {
         q: "L'enlèvement est-il gratuit à Arras ?",
-        a: "Oui, pour un véhicule complet et accessible.",
+        a: "Oui, dans le Pas-de-Calais comme ailleurs, dès lors que le véhicule est complet et accessible.",
       },
       {
         q: "Que dois-je préparer avant l'enlèvement ?",
@@ -969,7 +969,7 @@ export const departmentSectors = [
     access: [
       "Village viticole : signalez une rue étroite, en pente ou à sens unique.",
       "Reims : précisez le quartier et le type de parking.",
-      "Donnez plusieurs créneaux possibles.",
+      "Laissez-nous deux ou trois créneaux pour organiser le passage dans la Marne.",
     ],
     faq: [
       {
@@ -1010,7 +1010,7 @@ export const departmentSectors = [
     access: [
       "Signalez les accès en pente ou les chemins étroits.",
       "Indiquez le lieu-dit et l'emplacement du véhicule.",
-      "Proposez plusieurs dates.",
+      "Une fenêtre de quelques jours nous permet d'organiser la tournée dans l'Yonne.",
     ],
     faq: [
       {
@@ -1023,7 +1023,7 @@ export const departmentSectors = [
       },
       {
         q: "Pouvez-vous ramener une voiture de l'Yonne vers Paris ?",
-        a: "Oui, par remorquage longue distance.",
+        a: "Oui, sur plateau, en remorquage longue distance planifié.",
         link: { href: "/remorquage", label: "Remorquage" },
       },
     ],
@@ -1060,7 +1060,7 @@ export const departmentSectors = [
       },
       {
         q: "L'enlèvement est-il gratuit dans l'Aube ?",
-        a: "Oui, pour un véhicule complet et accessible.",
+        a: "Oui. Seule condition dans l'Aube : un véhicule complet et accessible.",
       },
       {
         q: "Que devient la voiture ?",
@@ -1141,7 +1141,7 @@ export const departmentSectors = [
         a: "Oui, en limite : Charleville-Mézières est à un peu plus de 200 km des Mureaux. Les interventions s'y font sur rendez-vous.",
       },
       {
-        q: "L'enlèvement est-il gratuit malgré la distance ?",
+        q: "La distance change-t-elle le prix de l'enlèvement ?",
         a: "Oui, pour un véhicule complet et accessible. Toute condition particulière est annoncée avant le déplacement.",
       },
       {
@@ -1172,9 +1172,9 @@ export const departmentSectors = [
       roads: "Axes principaux : A81, N162 et N12.",
     },
     access: [
-      "Décrivez le chemin et l'endroit où le camion peut se garer.",
+      "Indiquez le chemin d'accès et l'emplacement prévu pour le plateau en Mayenne.",
       "Indiquez le lieu-dit et un repère visible.",
-      "Proposez plusieurs dates.",
+      "Indiquez vos disponibilités de la semaine pour un passage en Mayenne.",
     ],
     faq: [
       {
@@ -1187,7 +1187,7 @@ export const departmentSectors = [
       },
       {
         q: "Pouvez-vous transporter un véhicule de Laval vers Paris ?",
-        a: "Oui, par remorquage longue distance.",
+        a: "Oui : remorquage longue distance, à la date qui vous convient.",
         link: { href: "/remorquage", label: "Remorquage" },
       },
     ],
@@ -1215,7 +1215,7 @@ export const departmentSectors = [
     access: [
       "Coteaux et villages : signalez les rues étroites ou en pente.",
       "Tours : précisez le quartier et le type de parking.",
-      "Donnez plusieurs créneaux possibles.",
+      "Un créneau souple facilite le déplacement en Indre-et-Loire.",
     ],
     faq: [
       {
@@ -1224,7 +1224,7 @@ export const departmentSectors = [
       },
       {
         q: "L'enlèvement est-il gratuit en Indre-et-Loire ?",
-        a: "Oui, pour un véhicule complet et accessible.",
+        a: "Oui : moteur, pot catalytique et batterie en place, et un accès possible, et c'est gratuit en Indre-et-Loire.",
       },
       {
         q: "Rachetez-vous les voitures accidentées à Tours ?",
@@ -1256,7 +1256,7 @@ export const departmentSectors = [
     access: [
       "Indiquez le lieu-dit et l'accès au véhicule.",
       "Signalez une barrière ou un chemin sablonneux en Sologne.",
-      "Proposez plusieurs dates.",
+      "Plus le créneau est souple, plus vite on vient dans le Cher.",
     ],
     faq: [
       {

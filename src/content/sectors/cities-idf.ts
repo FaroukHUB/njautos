@@ -45,7 +45,7 @@ export const citiesIdf: Sector[] = [
         title: "Ce qu'on rencontre souvent à Cergy",
         items: [
           {
-            title: "Voiture bloquée au sous-sol",
+            title: "Voiture coincée sous une dalle de Cergy",
             text: "Hauteur, niveau, rampe : avec ces trois informations, on sait si le camion peut descendre.",
           },
           {
@@ -97,12 +97,12 @@ export const citiesIdf: Sector[] = [
         title: "Trois cas fréquents à Pontoise",
         items: [
           {
-            title: "Voiture garée en pente",
+            title: "Voiture garée dans la vieille ville pentue",
             text: "Frein, roues, largeur de la rue : ces détails décident de la méthode de chargement.",
           },
           {
-            title: "Épave en parking de résidence",
-            text: "Si vous en êtes propriétaire, l'enlèvement est gratuit pour un véhicule complet.",
+            title: "Épave aux Louvrais",
+            text: "Indiquez la résidence et la place ; on passe à l'heure convenue.",
           },
           {
             title: "Panne sur la N14 ou l'A15",
@@ -202,7 +202,7 @@ export const citiesIdf: Sector[] = [
         title: "Trois cas fréquents à Sarcelles",
         items: [
           {
-            title: "Épave sur parking de résidence",
+            title: "Épave aux Lochères",
             text: "Carte grise et pièce d'identité suffisent pour un enlèvement gratuit si elle est complète.",
           },
           {
@@ -255,7 +255,7 @@ export const citiesIdf: Sector[] = [
         title: "Ce qu'on rencontre à Herblay",
         items: [
           {
-            title: "Voiture dans un garage",
+            title: "Voiture dans un garage près des bords de Seine",
             text: "Roues libres ou bloquées : dites-le, le chargement en dépend.",
           },
           {
@@ -263,8 +263,8 @@ export const citiesIdf: Sector[] = [
             text: "Indiquez où le camion peut faire demi-tour.",
           },
           {
-            title: "Panne sur la RD14",
-            text: "Mettez-vous en sécurité et appelez.",
+            title: "Voiture arrêtée sur la RD14",
+            text: "Axe très chargé : sortez côté trottoir et indiquez le magasin ou le rond-point le plus proche.",
           },
         ],
       },
@@ -312,12 +312,12 @@ export const citiesIdf: Sector[] = [
             text: "Le véhicule est dégagé, puis remorqué vers un garage ou chez vous.",
           },
           {
-            title: "Voiture qui ne sert plus",
+            title: "Ancienne voiture familiale",
             text: "Enlèvement gratuit en épave ou étude de rachat selon sa valeur.",
           },
           {
-            title: "Batterie à plat",
-            text: "Démarrage avec booster si possible.",
+            title: "Ne démarre plus un matin d'hiver",
+            text: "Le froid achève les batteries usées : démarrage sur place, puis conseil.",
           },
         ],
       },
@@ -334,7 +334,7 @@ export const citiesIdf: Sector[] = [
       "Épaviste à Paris : enlèvement d'épave gratuit, dépannage et remorquage 24h/24 dans les 20 arrondissements, rue et parkings souterrains. NJ Autos.",
     keywords: ["épaviste Paris", "dépannage voiture Paris", "enlèvement épave Paris gratuit", "remorquage Paris", "dépanneuse Paris 24h/24"],
     lead:
-      "À Paris, une voiture en panne ou une épave doit souvent être déplacée vite : stationnement payant, risque de fourrière, parkings souterrains étroits. NJ Autos intervient dans les 20 arrondissements, 24h/24, pour l'enlèvement d'épave, le dépannage et le remorquage.",
+      "Une voiture en panne ou une épave doit souvent être déplacée vite à Paris : stationnement payant, risque de fourrière, parkings souterrains étroits. NJ Autos intervient dans les 20 arrondissements, 24h/24, pour l'enlèvement d'épave, le dépannage et le remorquage.",
     access: [
       "Indiquez l'arrondissement : l'adresse précise n'est demandée qu'au moment de fixer l'heure.",
       "Parking souterrain : notez la hauteur maximale, le niveau et les horaires d'ouverture.",
@@ -392,7 +392,7 @@ export const citiesIdf: Sector[] = [
       "Nanterre, préfecture des Hauts-de-Seine, est à environ 25 km des Mureaux par l'A14. NJ Autos y intervient 24h/24 pour l'enlèvement d'épave, le dépannage et le remorquage, des quartiers résidentiels aux abords de La Défense.",
     access: [
       "Indiquez le quartier (centre, Parc, Université, Petit-Nanterre, Chemin de l'Île…).",
-      "Parking souterrain : précisez la hauteur et le niveau.",
+      "Parking souterrain à Nanterre : précisez la hauteur et le niveau.",
       "Près de La Défense ou de l'A86 : signalez si le véhicule gêne la circulation.",
     ],
     faq: [
@@ -420,8 +420,8 @@ export const citiesIdf: Sector[] = [
         title: "Ce qu'on rencontre à Nanterre",
         items: [
           {
-            title: "Panne près de l'A86",
-            text: "Mettez-vous en sécurité et appelez : le véhicule est dégagé en priorité.",
+            title: "Arrêt près de la sortie A86",
+            text: "Mettez-vous en retrait de la circulation ; on dégage la voiture vers un endroit sûr.",
           },
           {
             title: "Voiture en parking de bureaux",
@@ -498,8 +498,8 @@ export const citiesIdf: Sector[] = [
       "Colombes, dans la boucle nord de la Seine, mêle pavillons, résidences et zones d'activité. NJ Autos y intervient 24h/24 pour l'enlèvement d'épave, le dépannage et le remorquage.",
     access: [
       "Indiquez le quartier (centre, Petit-Colombes, Fossés-Jean, Europe…).",
-      "Pavillon : précisez si le véhicule est dans un garage ou une allée.",
-      "Parking de résidence : signalez qui peut ouvrir.",
+      "Pavillon à Colombes : précisez si le véhicule est dans un garage ou une allée.",
+      "Parking de résidence à Colombes : signalez qui peut ouvrir.",
     ],
     faq: [
       {
@@ -525,16 +525,16 @@ export const citiesIdf: Sector[] = [
         title: "Ce qu'on rencontre à Colombes",
         items: [
           {
-            title: "Voiture dans un garage de pavillon",
+            title: "Voiture dans un garage du Petit-Colombes",
             text: "Précisez la largeur de la porte et l'état des roues.",
           },
           {
-            title: "Épave sur parking de résidence",
+            title: "Épave aux Fossés-Jean",
             text: "Enlèvement gratuit si vous en êtes propriétaire et qu'elle est complète.",
           },
           {
-            title: "Panne sur l'A86",
-            text: "Mettez-vous en sécurité et appelez.",
+            title: "Immobilisé sur l'A86 côté Colombes",
+            text: "Gilet sur le dos, derrière la glissière, puis appel : on reprend le véhicule dès qu'il est sur une voie accessible.",
           },
         ],
       },
@@ -551,7 +551,7 @@ export const citiesIdf: Sector[] = [
     access: [
       "Indiquez le quartier (centre, Buzenval, Plaine, Bords de Seine…).",
       "Coteaux : signalez les rues en pente et étroites.",
-      "Parking souterrain : précisez la hauteur et le niveau.",
+      "Parking souterrain à Rueil-Malmaison : précisez la hauteur et le niveau.",
     ],
     faq: [
       {
@@ -579,7 +579,7 @@ export const citiesIdf: Sector[] = [
         title: "Trois cas fréquents à Rueil",
         items: [
           {
-            title: "Voiture garée en pente",
+            title: "Voiture sur les coteaux de Buzenval",
             text: "Frein et roues : ces détails décident de la méthode.",
           },
           {
@@ -587,8 +587,8 @@ export const citiesIdf: Sector[] = [
             text: "Hauteur et niveau : envoyez une photo de l'entrée.",
           },
           {
-            title: "Panne sur la N13",
-            text: "Mettez-vous en sécurité et appelez.",
+            title: "Calé sur la N13 vers Bougival",
+            text: "Mettez-vous hors de la chaussée et repérez la station ou le carrefour le plus proche avant d'appeler.",
           },
         ],
       },
@@ -687,11 +687,11 @@ export const citiesIdf: Sector[] = [
         title: "Trois cas fréquents à Saint-Denis",
         items: [
           {
-            title: "Utilitaire hors d'usage",
+            title: "Utilitaire hors d'usage à la Plaine",
             text: "Enlèvement gratuit s'il est complet, ou étude de rachat s'il garde une valeur.",
           },
           {
-            title: "Voiture sur parking de résidence",
+            title: "Voiture sur un parking de cité",
             text: "Carte grise et pièce d'identité, et l'enlèvement est organisé.",
           },
           {
@@ -712,8 +712,8 @@ export const citiesIdf: Sector[] = [
       "Aubervilliers, aux portes de Paris, compte beaucoup d'entreprises, d'entrepôts et de commerces de gros. NJ Autos y intervient 24h/24 pour l'enlèvement d'épave, le dépannage et le remorquage, pour les particuliers comme pour les professionnels.",
     access: [
       "Zone d'entrepôts : donnez le nom de l'entreprise et l'entrée camion.",
-      "Résidence : précisez l'emplacement du véhicule et qui peut ouvrir.",
-      "Rue étroite : indiquez où le camion peut s'arrêter.",
+      "Résidence à Aubervilliers : précisez l'emplacement du véhicule et qui peut ouvrir.",
+      "Rue étroite à Aubervilliers : indiquez où le camion peut s'arrêter.",
     ],
     faq: [
       {
@@ -748,8 +748,8 @@ export const citiesIdf: Sector[] = [
             text: "Sans accord du propriétaire, il faut passer par la procédure officielle. Avec son accord, c'est simple.",
           },
           {
-            title: "Panne sur le boulevard",
-            text: "Mettez-vous en sécurité et appelez.",
+            title: "En panne sur un boulevard d'Auber",
+            text: "Avenue Jean-Jaurès, boulevard Félix-Faure : indiquez le numéro devant lequel vous êtes, on se gare à côté.",
           },
         ],
       },
@@ -766,7 +766,7 @@ export const citiesIdf: Sector[] = [
     access: [
       "Indiquez le quartier (Bas-Montreuil, Croix-de-Chavaux, Murs-à-Pêches, Haut-Montreuil…).",
       "Cour ou passage : précisez la largeur de l'entrée.",
-      "Rue étroite : indiquez où le camion peut s'arrêter.",
+      "Rue étroite à Montreuil : indiquez où le camion peut s'arrêter.",
     ],
     faq: [
       {
@@ -817,8 +817,8 @@ export const citiesIdf: Sector[] = [
       "Aulnay-sous-Bois mêle quartiers pavillonnaires au sud et grands ensembles au nord. NJ Autos y intervient 24h/24 pour l'enlèvement d'épave, le dépannage et le remorquage.",
     access: [
       "Indiquez le quartier (Vieux-Pays, Mitry, Rose-des-Vents, Gros-Saule, Ambourget…).",
-      "Pavillon : précisez si le véhicule est dans un garage ou une allée.",
-      "Parking de résidence : signalez qui peut ouvrir.",
+      "Pavillon à Aulnay-sous-Bois : précisez si le véhicule est dans un garage ou une allée.",
+      "Parking de résidence à Aulnay-sous-Bois : signalez qui peut ouvrir.",
     ],
     faq: [
       {
@@ -844,16 +844,16 @@ export const citiesIdf: Sector[] = [
         title: "Ce qu'on rencontre à Aulnay",
         items: [
           {
-            title: "Voiture dans une allée de pavillon",
+            title: "Voiture dans une allée du Vieux-Pays",
             text: "Précisez la largeur du portail et l'état des roues.",
           },
           {
-            title: "Épave sur parking de résidence",
+            title: "Épave à la Rose-des-Vents",
             text: "Carte grise et pièce d'identité pour un enlèvement gratuit.",
           },
           {
-            title: "Panne sur l'A3 ou l'A1",
-            text: "Mettez-vous en sécurité et appelez.",
+            title: "Bloqué sur l'A3",
+            text: "Passez derrière la glissière ; sur autoroute, appelez la borne orange, puis nous pour la suite du transport.",
           },
         ],
       },
@@ -901,11 +901,11 @@ export const citiesIdf: Sector[] = [
             text: "Gilet, glissière, appel : le véhicule est dégagé en priorité.",
           },
           {
-            title: "Voiture sous une dalle",
+            title: "Voiture sous la dalle de l'Abreuvoir",
             text: "Précisez la hauteur et l'entrée du parking.",
           },
           {
-            title: "Voiture qui ne sert plus",
+            title: "Voiture remplacée par une neuve",
             text: "Enlèvement gratuit si elle est complète, ou étude de rachat.",
           },
         ],
@@ -924,7 +924,7 @@ export const citiesIdf: Sector[] = [
       "Créteil, préfecture du Val-de-Marne, a été en grande partie construite autour de son lac, avec des quartiers d'immeubles et de nombreux parkings. NJ Autos y intervient 24h/24 pour l'enlèvement d'épave, le dépannage et le remorquage.",
     access: [
       "Indiquez le quartier (Mont-Mesly, Palais, Lac, Échat, Vieux-Créteil…).",
-      "Parking souterrain : précisez la hauteur et le niveau.",
+      "Parking souterrain à Créteil : précisez la hauteur et le niveau.",
       "Panne sur l'A86 ou la RN406 : mettez-vous en sécurité avant d'appeler.",
     ],
     faq: [
@@ -959,8 +959,8 @@ export const citiesIdf: Sector[] = [
             text: "Batterie ou crevaison : dépannage sur place ou remorquage.",
           },
           {
-            title: "Panne sur l'A86",
-            text: "Mettez-vous en sécurité et appelez.",
+            title: "Panne à l'échangeur de Créteil",
+            text: "Restez hors des voies, notez la sortie (Créteil-Université, Pompadour…) et appelez.",
           },
         ],
       },
@@ -977,7 +977,7 @@ export const citiesIdf: Sector[] = [
     access: [
       "Indiquez le quartier (centre, Port-à-l'Anglais, Plateau, Balzac, Ardoines…).",
       "Zone d'activité des Ardoines : donnez le nom de l'entreprise.",
-      "Résidence : précisez l'emplacement du véhicule et qui peut ouvrir.",
+      "Résidence à Vitry-sur-Seine : précisez l'emplacement du véhicule et qui peut ouvrir.",
     ],
     faq: [
       {
@@ -1004,16 +1004,16 @@ export const citiesIdf: Sector[] = [
         title: "Trois cas fréquents à Vitry",
         items: [
           {
-            title: "Véhicules de flotte en fin de vie",
-            text: "Enlèvement groupé ou rachat selon l'état.",
+            title: "Fin de flotte aux Ardoines",
+            text: "Plusieurs véhicules à sortir : un seul rendez-vous, chargements enchaînés.",
           },
           {
-            title: "Épave sur parking de résidence",
-            text: "Carte grise et pièce d'identité suffisent.",
+            title: "Épave au Plateau",
+            text: "Le gardien peut ouvrir à votre place si vous n'êtes pas disponible.",
           },
           {
-            title: "Panne sur la RD5",
-            text: "Mettez-vous en sécurité et appelez.",
+            title: "Arrêt sur la RD5 (avenue de Paris)",
+            text: "Rabattez-vous sur le côté, gilet enfilé, et donnez l'arrêt de tram ou de bus le plus proche.",
           },
         ],
       },
@@ -1029,7 +1029,7 @@ export const citiesIdf: Sector[] = [
       "Champigny-sur-Marne, en bord de Marne, est une grande ville avec beaucoup de pavillons et plusieurs grands quartiers d'habitat. NJ Autos y intervient 24h/24 pour l'enlèvement d'épave, le dépannage et le remorquage.",
     access: [
       "Indiquez le quartier (centre, Bois-l'Abbé, Mordacs, Coeuilly, Plant…).",
-      "Pavillon : précisez si le véhicule est dans un garage ou une allée.",
+      "Pavillon à Champigny-sur-Marne : précisez si le véhicule est dans un garage ou une allée.",
       "Panne sur l'A4 : mettez-vous en sécurité avant d'appeler.",
     ],
     faq: [
@@ -1060,12 +1060,12 @@ export const citiesIdf: Sector[] = [
             text: "Pente de la rampe et état des roues décident de la méthode.",
           },
           {
-            title: "Voiture garée devant la maison",
+            title: "Voiture garée sur le trottoir du pavillon",
             text: "Enlèvement rapide si le camion peut s'arrêter à côté.",
           },
           {
-            title: "Panne sur l'A4",
-            text: "Mettez-vous en sécurité et appelez.",
+            title: "Arrêt d'urgence sur l'A4",
+            text: "Sortez côté droit, éloignez-vous des voies ; une fois la voiture évacuée de l'autoroute, on la conduit au garage.",
           },
         ],
       },
@@ -1082,7 +1082,7 @@ export const citiesIdf: Sector[] = [
     access: [
       "Indiquez le quartier (Adamville, La Varenne, Le Parc, Saint-Maur-Créteil…).",
       "Propriété : précisez la largeur du portail et l'emplacement du véhicule.",
-      "Rue étroite : indiquez où le camion peut s'arrêter.",
+      "Rue étroite à Saint-Maur-des-Fossés : indiquez où le camion peut s'arrêter.",
     ],
     faq: [
       {
@@ -1109,7 +1109,7 @@ export const citiesIdf: Sector[] = [
         title: "Trois cas fréquents à Saint-Maur",
         items: [
           {
-            title: "Voiture dans une propriété",
+            title: "Voiture dans une propriété à La Varenne",
             text: "Largeur du portail et état de l'allée : envoyez une photo.",
           },
           {

@@ -4,6 +4,8 @@ import { company } from "@/config/company";
 import { shouldNoindex } from "@/lib/publication";
 
 interface BuildMetadataInput {
+  /** Page publiée mais pas encore ouverte à Google (noindex, liens suivis). */
+  holdIndex?: boolean;
   path: string;
   title: string;
   description: string;
@@ -25,8 +27,9 @@ export function buildMetadata({
   absoluteTitle,
   draft,
   article,
+  holdIndex,
 }: BuildMetadataInput): Metadata {
-  const noindex = shouldNoindex({ draft });
+  const noindex = shouldNoindex({ draft }) || Boolean(holdIndex);
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
