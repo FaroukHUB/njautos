@@ -33,7 +33,7 @@ export function Footer() {
       </div>
       <div className="border-t border-white/10">
         <p className="mx-auto max-w-6xl px-4 py-5 pb-24 text-xs text-white/60 sm:pb-5">
-          © {new Date().getFullYear()} {company.brandName} — enlèvement d&apos;épave, dépannage et remorquage 24h/24.
+          © {company.brandName} — enlèvement d&apos;épave, dépannage et remorquage 24h/24.
         </p>
       </div>
     </footer>
