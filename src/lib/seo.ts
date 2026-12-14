@@ -87,7 +87,6 @@ export function organizationJsonLd() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: company.brandName,
-    legalName: company.legalName,
     url: `${siteUrl}/`,
     ...(company.phone ? { telephone: company.phone.e164 } : {}),
     ...(company.email ? { email: company.email.value } : {}),
