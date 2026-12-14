@@ -17,7 +17,7 @@ export function Header() {
       >
         Aller au contenu
       </a>
-      <div className="relative mx-auto flex h-[4.5rem] max-w-6xl items-center justify-between gap-2 px-4 sm:gap-4">
+      <div className="relative mx-auto flex h-[4.75rem] max-w-6xl sm:h-[6rem] items-center justify-between gap-2 px-4 sm:gap-4">
         <Logo />
         <nav aria-label="Navigation principale" className="hidden xl:block">
           <ul className="flex items-center gap-0.5">
